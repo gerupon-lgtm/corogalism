@@ -1,0 +1,3805 @@
+{
+  "version": "0.8.20",
+  "boundary": "Chrome with simulated beta/gamma orientation events, virtual clock, isolated localStorage and service workers blocked. Existing debug teleports accelerate tutorial/progression checks. Not physical-device sensitivity, fatigue, sensor accuracy or human comprehension acceptance.",
+  "errors": [],
+  "layouts": [
+    {
+      "label": "393x740-challenge-ready",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "BODY",
+      "board": {
+        "x": 24.5,
+        "y": 191.046875,
+        "width": 344,
+        "height": 344,
+        "right": 368.5,
+        "bottom": 535.046875
+      },
+      "nextContentTop": 554.046875,
+      "strip": {
+        "x": 62.25,
+        "y": 202.046875,
+        "width": 268.5,
+        "height": 38,
+        "right": 330.75,
+        "bottom": 240.046875,
+        "layer": {
+          "x": 35.5,
+          "y": 202.046875,
+          "width": 322,
+          "height": 38,
+          "right": 357.5,
+          "bottom": 240.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": false,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "楽な角度で少し静止してください"
+      },
+      "intro": null,
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "393x740-awaiting-intent",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "BODY",
+      "board": {
+        "x": 24.5,
+        "y": 191.046875,
+        "width": 344,
+        "height": 344,
+        "right": 368.5,
+        "bottom": 535.046875
+      },
+      "nextContentTop": 554.046875,
+      "strip": {
+        "x": 107.25,
+        "y": 537.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 285.75,
+        "bottom": 551.046875,
+        "layer": {
+          "x": 27.5,
+          "y": 537.046875,
+          "width": 338,
+          "height": 14,
+          "right": 365.5,
+          "bottom": 551.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 742,
+          "lowerHalfChanged": 372,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "393x740-settings-calibration-help",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "btn-settings-calibrate",
+      "board": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "nextContentTop": 0,
+      "strip": null,
+      "intro": null,
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "393x740-zero-result",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "run-heading",
+      "board": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "nextContentTop": 0,
+      "strip": null,
+      "intro": null,
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "393x740-one-stage-best",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "run-heading",
+      "board": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "nextContentTop": 0,
+      "strip": null,
+      "intro": null,
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "393x740-tutorial-intro",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "BODY",
+      "board": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "nextContentTop": 0,
+      "strip": null,
+      "intro": null,
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "393x740-tutorial1-waiting",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "BODY",
+      "board": {
+        "x": 48.5,
+        "y": 191.046875,
+        "width": 296,
+        "height": 296,
+        "right": 344.5,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": {
+        "x": 107.25,
+        "y": 489.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 285.75,
+        "bottom": 503.046875,
+        "layer": {
+          "x": 51.5,
+          "y": 489.046875,
+          "width": 290,
+          "height": 14,
+          "right": 341.5,
+          "bottom": 503.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 742,
+          "lowerHalfChanged": 372,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 57.5,
+        "y": 506.046875,
+        "width": 278,
+        "height": 132,
+        "right": 335.5,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 143.5,
+            "y": 534.15625,
+            "width": 183,
+            "height": 18.1875,
+            "right": 326.5,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 143.5,
+            "y": 555.34375,
+            "width": 183,
+            "height": 16.796875,
+            "right": 326.5,
+            "bottom": 572.140625
+          },
+          {
+            "text": "→カップを目指そう。少し右に傾けて道を進もう。",
+            "x": 143.5,
+            "y": 575.140625,
+            "width": 183,
+            "height": 34.78125,
+            "right": 326.5,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "→カップを目指そう。少し右に傾けて道を進もう。",
+        "arrow": "→"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "393x740-tutorial1-active",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "btn-tutorial-demo",
+      "board": {
+        "x": 48.5,
+        "y": 191.046875,
+        "width": 296,
+        "height": 296,
+        "right": 344.5,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 57.5,
+        "y": 506.046875,
+        "width": 278,
+        "height": 132,
+        "right": 335.5,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 143.5,
+            "y": 534.15625,
+            "width": 183,
+            "height": 18.1875,
+            "right": 326.5,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 143.5,
+            "y": 555.34375,
+            "width": 183,
+            "height": 16.796875,
+            "right": 326.5,
+            "bottom": 572.140625
+          },
+          {
+            "text": "↗カップを目指そう。少し上右に傾けて道を進もう。",
+            "x": 143.5,
+            "y": 575.140625,
+            "width": 183,
+            "height": 34.78125,
+            "right": 326.5,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "↗カップを目指そう。少し上右に傾けて道を進もう。",
+        "arrow": "↗"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "393x740-tutorial1-clear",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "btn-next",
+      "board": {
+        "x": 48.5,
+        "y": 191.046875,
+        "width": 296,
+        "height": 296,
+        "right": 344.5,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 57.5,
+        "y": 506.046875,
+        "width": 278,
+        "height": 132,
+        "right": 335.5,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 143.5,
+            "y": 534.15625,
+            "width": 183,
+            "height": 18.1875,
+            "right": 326.5,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 143.5,
+            "y": 555.34375,
+            "width": 183,
+            "height": 16.796875,
+            "right": 326.5,
+            "bottom": 572.140625
+          },
+          {
+            "text": "—少しずつ傾けて、カップを目指そう。",
+            "x": 143.5,
+            "y": 575.140625,
+            "width": 183,
+            "height": 34.78125,
+            "right": 326.5,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "—少しずつ傾けて、カップを目指そう。",
+        "arrow": "—"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "393x740-tutorial2-waiting",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 48.5,
+        "y": 191.046875,
+        "width": 296,
+        "height": 296,
+        "right": 344.5,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": {
+        "x": 107.25,
+        "y": 489.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 285.75,
+        "bottom": 503.046875,
+        "layer": {
+          "x": 51.5,
+          "y": 489.046875,
+          "width": 290,
+          "height": 14,
+          "right": 341.5,
+          "bottom": 503.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 742,
+          "lowerHalfChanged": 372,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 57.5,
+        "y": 506.046875,
+        "width": 278,
+        "height": 132,
+        "right": 335.5,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ラケットで、ポン！",
+            "x": 143.5,
+            "y": 534.15625,
+            "width": 183,
+            "height": 18.1875,
+            "right": 326.5,
+            "bottom": 552.34375
+          },
+          {
+            "text": "中心はまっすぐ。端なら斜めへ。",
+            "x": 143.5,
+            "y": 555.34375,
+            "width": 180,
+            "height": 16.796875,
+            "right": 323.5,
+            "bottom": 572.140625
+          },
+          {
+            "text": "↗カップへ続く入口へ。少し右上に傾けよう。",
+            "x": 143.5,
+            "y": 575.140625,
+            "width": 183,
+            "height": 34.78125,
+            "right": 326.5,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "↗カップへ続く入口へ。少し右上に傾けよう。",
+        "arrow": "↗"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "393x740-tutorial2-active",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "btn-tutorial-demo",
+      "board": {
+        "x": 48.5,
+        "y": 191.046875,
+        "width": 296,
+        "height": 296,
+        "right": 344.5,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 57.5,
+        "y": 506.046875,
+        "width": 278,
+        "height": 132,
+        "right": 335.5,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ラケットで、ポン！",
+            "x": 143.5,
+            "y": 534.15625,
+            "width": 183,
+            "height": 18.1875,
+            "right": 326.5,
+            "bottom": 552.34375
+          },
+          {
+            "text": "中心はまっすぐ。端なら斜めへ。",
+            "x": 143.5,
+            "y": 555.34375,
+            "width": 180,
+            "height": 16.796875,
+            "right": 323.5,
+            "bottom": 572.140625
+          },
+          {
+            "text": "↗カップへ続く入口へ。少し右上に傾けよう。",
+            "x": 143.5,
+            "y": 575.140625,
+            "width": 183,
+            "height": 34.78125,
+            "right": 326.5,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "↗カップへ続く入口へ。少し右上に傾けよう。",
+        "arrow": "↗"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "393x740-tutorial2-clear",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "btn-next",
+      "board": {
+        "x": 48.5,
+        "y": 191.046875,
+        "width": 296,
+        "height": 296,
+        "right": 344.5,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 57.5,
+        "y": 506.046875,
+        "width": 278,
+        "height": 132,
+        "right": 335.5,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 143.5,
+            "y": 534.15625,
+            "width": 183,
+            "height": 18.1875,
+            "right": 326.5,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 143.5,
+            "y": 555.34375,
+            "width": 183,
+            "height": 16.796875,
+            "right": 326.5,
+            "bottom": 572.140625
+          },
+          {
+            "text": "↗少しずつ傾けて、カップを目指そう。",
+            "x": 143.5,
+            "y": 575.140625,
+            "width": 183,
+            "height": 34.78125,
+            "right": 326.5,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "↗少しずつ傾けて、カップを目指そう。",
+        "arrow": "↗"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "393x740-tutorial3-waiting",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 48.5,
+        "y": 191.046875,
+        "width": 296,
+        "height": 296,
+        "right": 344.5,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": {
+        "x": 107.25,
+        "y": 489.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 285.75,
+        "bottom": 503.046875,
+        "layer": {
+          "x": 51.5,
+          "y": 489.046875,
+          "width": 290,
+          "height": 14,
+          "right": 341.5,
+          "bottom": 503.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 742,
+          "lowerHalfChanged": 372,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 57.5,
+        "y": 506.046875,
+        "width": 278,
+        "height": 132,
+        "right": 335.5,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "傾けて、道をつくろう",
+            "x": 143.5,
+            "y": 525.765625,
+            "width": 183,
+            "height": 18.1875,
+            "right": 326.5,
+            "bottom": 543.953125
+          },
+          {
+            "text": "球と戸は同じ傾き。綿で球を待たせよう。",
+            "x": 143.5,
+            "y": 546.953125,
+            "width": 183,
+            "height": 33.59375,
+            "right": 326.5,
+            "bottom": 580.546875
+          },
+          {
+            "text": "↙1の戸の上が空いた。少し左下に傾けて通ろう。",
+            "x": 143.5,
+            "y": 583.546875,
+            "width": 183,
+            "height": 34.78125,
+            "right": 326.5,
+            "bottom": 618.328125
+          }
+        ],
+        "hint": "↙1の戸の上が空いた。少し左下に傾けて通ろう。",
+        "arrow": "↙"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "393x740-tutorial3-active",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "btn-tutorial-demo",
+      "board": {
+        "x": 48.5,
+        "y": 191.046875,
+        "width": 296,
+        "height": 296,
+        "right": 344.5,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 57.5,
+        "y": 506.046875,
+        "width": 278,
+        "height": 132,
+        "right": 335.5,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "傾けて、道をつくろう",
+            "x": 143.5,
+            "y": 525.765625,
+            "width": 183,
+            "height": 18.1875,
+            "right": 326.5,
+            "bottom": 543.953125
+          },
+          {
+            "text": "球と戸は同じ傾き。綿で球を待たせよう。",
+            "x": 143.5,
+            "y": 546.953125,
+            "width": 183,
+            "height": 33.59375,
+            "right": 326.5,
+            "bottom": 580.546875
+          },
+          {
+            "text": "↓1の戸が下へ動くと上が空く。少し下に傾けよう。",
+            "x": 143.5,
+            "y": 583.546875,
+            "width": 183,
+            "height": 34.78125,
+            "right": 326.5,
+            "bottom": 618.328125
+          }
+        ],
+        "hint": "↓1の戸が下へ動くと上が空く。少し下に傾けよう。",
+        "arrow": "↓"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "393x740-tutorial3-clear",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "btn-next",
+      "board": {
+        "x": 48.5,
+        "y": 191.046875,
+        "width": 296,
+        "height": 296,
+        "right": 344.5,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 57.5,
+        "y": 506.046875,
+        "width": 278,
+        "height": 132,
+        "right": 335.5,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 143.5,
+            "y": 534.15625,
+            "width": 183,
+            "height": 18.1875,
+            "right": 326.5,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 143.5,
+            "y": 555.34375,
+            "width": 183,
+            "height": 16.796875,
+            "right": 326.5,
+            "bottom": 572.140625
+          },
+          {
+            "text": "↓少しずつ傾けて、カップを目指そう。",
+            "x": 143.5,
+            "y": 575.140625,
+            "width": 183,
+            "height": 34.78125,
+            "right": 326.5,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "↓少しずつ傾けて、カップを目指そう。",
+        "arrow": "↓"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "360x740-tutorial-intro",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "BODY",
+      "board": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "nextContentTop": 0,
+      "strip": null,
+      "intro": null,
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "360x740-tutorial1-waiting",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "BODY",
+      "board": {
+        "x": 30,
+        "y": 187.046875,
+        "width": 300,
+        "height": 300,
+        "right": 330,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": {
+        "x": 90.75,
+        "y": 489.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 269.25,
+        "bottom": 503.046875,
+        "layer": {
+          "x": 33,
+          "y": 489.046875,
+          "width": 294,
+          "height": 14,
+          "right": 327,
+          "bottom": 503.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 730,
+          "lowerHalfChanged": 363,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 39,
+        "y": 506.046875,
+        "width": 282,
+        "height": 132,
+        "right": 321,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 125,
+            "y": 534.15625,
+            "width": 187,
+            "height": 18.1875,
+            "right": 312,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 125,
+            "y": 555.34375,
+            "width": 187,
+            "height": 16.796875,
+            "right": 312,
+            "bottom": 572.140625
+          },
+          {
+            "text": "→カップを目指そう。少し右に傾けて道を進もう。",
+            "x": 125,
+            "y": 575.140625,
+            "width": 187,
+            "height": 34.78125,
+            "right": 312,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "→カップを目指そう。少し右に傾けて道を進もう。",
+        "arrow": "→"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "360x740-tutorial1-active",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "btn-tutorial-demo",
+      "board": {
+        "x": 30,
+        "y": 187.046875,
+        "width": 300,
+        "height": 300,
+        "right": 330,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 39,
+        "y": 506.046875,
+        "width": 282,
+        "height": 132,
+        "right": 321,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 125,
+            "y": 534.15625,
+            "width": 187,
+            "height": 18.1875,
+            "right": 312,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 125,
+            "y": 555.34375,
+            "width": 187,
+            "height": 16.796875,
+            "right": 312,
+            "bottom": 572.140625
+          },
+          {
+            "text": "↗カップを目指そう。少し上右に傾けて道を進もう。",
+            "x": 125,
+            "y": 575.140625,
+            "width": 187,
+            "height": 34.78125,
+            "right": 312,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "↗カップを目指そう。少し上右に傾けて道を進もう。",
+        "arrow": "↗"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "360x740-tutorial1-clear",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "btn-next",
+      "board": {
+        "x": 30,
+        "y": 187.046875,
+        "width": 300,
+        "height": 300,
+        "right": 330,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 39,
+        "y": 506.046875,
+        "width": 282,
+        "height": 132,
+        "right": 321,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 125,
+            "y": 534.15625,
+            "width": 187,
+            "height": 18.1875,
+            "right": 312,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 125,
+            "y": 555.34375,
+            "width": 187,
+            "height": 16.796875,
+            "right": 312,
+            "bottom": 572.140625
+          },
+          {
+            "text": "—少しずつ傾けて、カップを目指そう。",
+            "x": 125,
+            "y": 575.140625,
+            "width": 187,
+            "height": 34.78125,
+            "right": 312,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "—少しずつ傾けて、カップを目指そう。",
+        "arrow": "—"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "360x740-tutorial2-waiting",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 30,
+        "y": 187.046875,
+        "width": 300,
+        "height": 300,
+        "right": 330,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": {
+        "x": 90.75,
+        "y": 489.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 269.25,
+        "bottom": 503.046875,
+        "layer": {
+          "x": 33,
+          "y": 489.046875,
+          "width": 294,
+          "height": 14,
+          "right": 327,
+          "bottom": 503.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 730,
+          "lowerHalfChanged": 363,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 39,
+        "y": 506.046875,
+        "width": 282,
+        "height": 132,
+        "right": 321,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ラケットで、ポン！",
+            "x": 125,
+            "y": 534.15625,
+            "width": 187,
+            "height": 18.1875,
+            "right": 312,
+            "bottom": 552.34375
+          },
+          {
+            "text": "中心はまっすぐ。端なら斜めへ。",
+            "x": 125,
+            "y": 555.34375,
+            "width": 180,
+            "height": 16.796875,
+            "right": 305,
+            "bottom": 572.140625
+          },
+          {
+            "text": "↘カップへ続く入口へ。少し右下に傾けよう。",
+            "x": 125,
+            "y": 575.140625,
+            "width": 187,
+            "height": 34.78125,
+            "right": 312,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "↘カップへ続く入口へ。少し右下に傾けよう。",
+        "arrow": "↘"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "360x740-tutorial2-active",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "btn-tutorial-demo",
+      "board": {
+        "x": 30,
+        "y": 187.046875,
+        "width": 300,
+        "height": 300,
+        "right": 330,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 39,
+        "y": 506.046875,
+        "width": 282,
+        "height": 132,
+        "right": 321,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ラケットで、ポン！",
+            "x": 125,
+            "y": 534.15625,
+            "width": 187,
+            "height": 18.1875,
+            "right": 312,
+            "bottom": 552.34375
+          },
+          {
+            "text": "中心はまっすぐ。端なら斜めへ。",
+            "x": 125,
+            "y": 555.34375,
+            "width": 180,
+            "height": 16.796875,
+            "right": 305,
+            "bottom": 572.140625
+          },
+          {
+            "text": "↘カップへ続く入口へ。少し右下に傾けよう。",
+            "x": 125,
+            "y": 575.140625,
+            "width": 187,
+            "height": 34.78125,
+            "right": 312,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "↘カップへ続く入口へ。少し右下に傾けよう。",
+        "arrow": "↘"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "360x740-tutorial2-clear",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "btn-next",
+      "board": {
+        "x": 30,
+        "y": 187.046875,
+        "width": 300,
+        "height": 300,
+        "right": 330,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 39,
+        "y": 506.046875,
+        "width": 282,
+        "height": 132,
+        "right": 321,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 125,
+            "y": 534.15625,
+            "width": 187,
+            "height": 18.1875,
+            "right": 312,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 125,
+            "y": 555.34375,
+            "width": 187,
+            "height": 16.796875,
+            "right": 312,
+            "bottom": 572.140625
+          },
+          {
+            "text": "↘少しずつ傾けて、カップを目指そう。",
+            "x": 125,
+            "y": 575.140625,
+            "width": 187,
+            "height": 34.78125,
+            "right": 312,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "↘少しずつ傾けて、カップを目指そう。",
+        "arrow": "↘"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "360x740-tutorial3-waiting",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 30,
+        "y": 187.046875,
+        "width": 300,
+        "height": 300,
+        "right": 330,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": {
+        "x": 90.75,
+        "y": 489.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 269.25,
+        "bottom": 503.046875,
+        "layer": {
+          "x": 33,
+          "y": 489.046875,
+          "width": 294,
+          "height": 14,
+          "right": 327,
+          "bottom": 503.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 730,
+          "lowerHalfChanged": 363,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 39,
+        "y": 506.046875,
+        "width": 282,
+        "height": 132,
+        "right": 321,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "傾けて、道をつくろう",
+            "x": 125,
+            "y": 525.765625,
+            "width": 187,
+            "height": 18.1875,
+            "right": 312,
+            "bottom": 543.953125
+          },
+          {
+            "text": "球と戸は同じ傾き。綿で球を待たせよう。",
+            "x": 125,
+            "y": 546.953125,
+            "width": 187,
+            "height": 33.59375,
+            "right": 312,
+            "bottom": 580.546875
+          },
+          {
+            "text": "↘1の戸の左が空いた。少し右下に傾けて通ろう。",
+            "x": 125,
+            "y": 583.546875,
+            "width": 187,
+            "height": 34.78125,
+            "right": 312,
+            "bottom": 618.328125
+          }
+        ],
+        "hint": "↘1の戸の左が空いた。少し右下に傾けて通ろう。",
+        "arrow": "↘"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "360x740-tutorial3-active",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "btn-tutorial-demo",
+      "board": {
+        "x": 30,
+        "y": 187.046875,
+        "width": 300,
+        "height": 300,
+        "right": 330,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 39,
+        "y": 506.046875,
+        "width": 282,
+        "height": 132,
+        "right": 321,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "傾けて、道をつくろう",
+            "x": 125,
+            "y": 525.765625,
+            "width": 187,
+            "height": 18.1875,
+            "right": 312,
+            "bottom": 543.953125
+          },
+          {
+            "text": "球と戸は同じ傾き。綿で球を待たせよう。",
+            "x": 125,
+            "y": 546.953125,
+            "width": 187,
+            "height": 33.59375,
+            "right": 312,
+            "bottom": 580.546875
+          },
+          {
+            "text": "→1の戸が右へ動くと左が空く。少し右に傾けよう。",
+            "x": 125,
+            "y": 583.546875,
+            "width": 187,
+            "height": 34.78125,
+            "right": 312,
+            "bottom": 618.328125
+          }
+        ],
+        "hint": "→1の戸が右へ動くと左が空く。少し右に傾けよう。",
+        "arrow": "→"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "360x740-tutorial3-clear",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "btn-next",
+      "board": {
+        "x": 30,
+        "y": 187.046875,
+        "width": 300,
+        "height": 300,
+        "right": 330,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 39,
+        "y": 506.046875,
+        "width": 282,
+        "height": 132,
+        "right": 321,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 125,
+            "y": 534.15625,
+            "width": 187,
+            "height": 18.1875,
+            "right": 312,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 125,
+            "y": 555.34375,
+            "width": 187,
+            "height": 16.796875,
+            "right": 312,
+            "bottom": 572.140625
+          },
+          {
+            "text": "→少しずつ傾けて、カップを目指そう。",
+            "x": 125,
+            "y": 575.140625,
+            "width": 187,
+            "height": 34.78125,
+            "right": 312,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "→少しずつ傾けて、カップを目指そう。",
+        "arrow": "→"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "390x700-tutorial-intro",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "BODY",
+      "board": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "nextContentTop": 0,
+      "strip": null,
+      "intro": null,
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "390x700-tutorial1-waiting",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "BODY",
+      "board": {
+        "x": 67,
+        "y": 191.046875,
+        "width": 256,
+        "height": 256,
+        "right": 323,
+        "bottom": 447.046875
+      },
+      "nextContentTop": 466.046875,
+      "strip": {
+        "x": 105.75,
+        "y": 449.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 284.25,
+        "bottom": 463.046875,
+        "layer": {
+          "x": 70,
+          "y": 449.046875,
+          "width": 250,
+          "height": 14,
+          "right": 320,
+          "bottom": 463.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 730,
+          "lowerHalfChanged": 363,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 76,
+        "y": 466.046875,
+        "width": 238,
+        "height": 132,
+        "right": 314,
+        "bottom": 598.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 162,
+            "y": 477.0625,
+            "width": 143,
+            "height": 18.1875,
+            "right": 305,
+            "bottom": 495.25
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 162,
+            "y": 498.25,
+            "width": 143,
+            "height": 33.59375,
+            "right": 305,
+            "bottom": 531.84375
+          },
+          {
+            "text": "→カップを目指そう。少し右に傾けて道を進もう。",
+            "x": 162,
+            "y": 534.84375,
+            "width": 143,
+            "height": 52.171875,
+            "right": 305,
+            "bottom": 587.015625
+          }
+        ],
+        "hint": "→カップを目指そう。少し右に傾けて道を進もう。",
+        "arrow": "→"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "390x700-tutorial1-active",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "btn-tutorial-demo",
+      "board": {
+        "x": 67,
+        "y": 191.046875,
+        "width": 256,
+        "height": 256,
+        "right": 323,
+        "bottom": 447.046875
+      },
+      "nextContentTop": 466.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 76,
+        "y": 466.046875,
+        "width": 238,
+        "height": 132,
+        "right": 314,
+        "bottom": 598.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 162,
+            "y": 477.0625,
+            "width": 143,
+            "height": 18.1875,
+            "right": 305,
+            "bottom": 495.25
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 162,
+            "y": 498.25,
+            "width": 143,
+            "height": 33.59375,
+            "right": 305,
+            "bottom": 531.84375
+          },
+          {
+            "text": "↗カップを目指そう。少し上右に傾けて道を進もう。",
+            "x": 162,
+            "y": 534.84375,
+            "width": 143,
+            "height": 52.171875,
+            "right": 305,
+            "bottom": 587.015625
+          }
+        ],
+        "hint": "↗カップを目指そう。少し上右に傾けて道を進もう。",
+        "arrow": "↗"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "390x700-tutorial-leaf",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "btn-tutorial-demo",
+      "board": {
+        "x": 67,
+        "y": 191.046875,
+        "width": 256,
+        "height": 256,
+        "right": 323,
+        "bottom": 447.046875
+      },
+      "nextContentTop": 466.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 76,
+        "y": 466.046875,
+        "width": 238,
+        "height": 132,
+        "right": 314,
+        "bottom": 598.046875,
+        "texts": [
+          {
+            "text": "はっぱが、まもる",
+            "x": 162,
+            "y": 475.765625,
+            "width": 143,
+            "height": 18.1875,
+            "right": 305,
+            "bottom": 493.953125
+          },
+          {
+            "text": "ダメージを先に引き受ける。",
+            "x": 162,
+            "y": 496.953125,
+            "width": 143,
+            "height": 33.59375,
+            "right": 305,
+            "bottom": 530.546875
+          },
+          {
+            "text": "↓まもり満タンでは、葉っぱは残るよ。",
+            "x": 162,
+            "y": 533.546875,
+            "width": 143,
+            "height": 34.78125,
+            "right": 305,
+            "bottom": 568.328125
+          }
+        ],
+        "hint": "↓まもり満タンでは、葉っぱは残るよ。",
+        "arrow": "↓"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "390x700-tutorial1-clear",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "btn-next",
+      "board": {
+        "x": 67,
+        "y": 191.046875,
+        "width": 256,
+        "height": 256,
+        "right": 323,
+        "bottom": 447.046875
+      },
+      "nextContentTop": 466.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 76,
+        "y": 466.046875,
+        "width": 238,
+        "height": 132,
+        "right": 314,
+        "bottom": 598.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 162,
+            "y": 485.765625,
+            "width": 143,
+            "height": 18.1875,
+            "right": 305,
+            "bottom": 503.953125
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 162,
+            "y": 506.953125,
+            "width": 143,
+            "height": 33.59375,
+            "right": 305,
+            "bottom": 540.546875
+          },
+          {
+            "text": "↓少しずつ傾けて、カップを目指そう。",
+            "x": 162,
+            "y": 543.546875,
+            "width": 143,
+            "height": 34.78125,
+            "right": 305,
+            "bottom": 578.328125
+          }
+        ],
+        "hint": "↓少しずつ傾けて、カップを目指そう。",
+        "arrow": "↓"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "390x700-tutorial2-waiting",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 67,
+        "y": 191.046875,
+        "width": 256,
+        "height": 256,
+        "right": 323,
+        "bottom": 447.046875
+      },
+      "nextContentTop": 466.046875,
+      "strip": {
+        "x": 105.75,
+        "y": 449.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 284.25,
+        "bottom": 463.046875,
+        "layer": {
+          "x": 70,
+          "y": 449.046875,
+          "width": 250,
+          "height": 14,
+          "right": 320,
+          "bottom": 463.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 730,
+          "lowerHalfChanged": 363,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 76,
+        "y": 466.046875,
+        "width": 238,
+        "height": 132,
+        "right": 314,
+        "bottom": 598.046875,
+        "texts": [
+          {
+            "text": "ラケットで、ポン！",
+            "x": 162,
+            "y": 485.765625,
+            "width": 143,
+            "height": 18.1875,
+            "right": 305,
+            "bottom": 503.953125
+          },
+          {
+            "text": "中心はまっすぐ。端なら斜めへ。",
+            "x": 162,
+            "y": 506.953125,
+            "width": 143,
+            "height": 33.59375,
+            "right": 305,
+            "bottom": 540.546875
+          },
+          {
+            "text": "↘カップへ続く入口へ。少し右下に傾けよう。",
+            "x": 162,
+            "y": 543.546875,
+            "width": 143,
+            "height": 34.78125,
+            "right": 305,
+            "bottom": 578.328125
+          }
+        ],
+        "hint": "↘カップへ続く入口へ。少し右下に傾けよう。",
+        "arrow": "↘"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "390x700-tutorial2-active",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "btn-tutorial-demo",
+      "board": {
+        "x": 67,
+        "y": 191.046875,
+        "width": 256,
+        "height": 256,
+        "right": 323,
+        "bottom": 447.046875
+      },
+      "nextContentTop": 466.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 76,
+        "y": 466.046875,
+        "width": 238,
+        "height": 132,
+        "right": 314,
+        "bottom": 598.046875,
+        "texts": [
+          {
+            "text": "ラケットで、ポン！",
+            "x": 162,
+            "y": 485.765625,
+            "width": 143,
+            "height": 18.1875,
+            "right": 305,
+            "bottom": 503.953125
+          },
+          {
+            "text": "中心はまっすぐ。端なら斜めへ。",
+            "x": 162,
+            "y": 506.953125,
+            "width": 143,
+            "height": 33.59375,
+            "right": 305,
+            "bottom": 540.546875
+          },
+          {
+            "text": "↘カップへ続く入口へ。少し右下に傾けよう。",
+            "x": 162,
+            "y": 543.546875,
+            "width": 143,
+            "height": 34.78125,
+            "right": 305,
+            "bottom": 578.328125
+          }
+        ],
+        "hint": "↘カップへ続く入口へ。少し右下に傾けよう。",
+        "arrow": "↘"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "390x700-tutorial2-clear",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "btn-next",
+      "board": {
+        "x": 67,
+        "y": 191.046875,
+        "width": 256,
+        "height": 256,
+        "right": 323,
+        "bottom": 447.046875
+      },
+      "nextContentTop": 466.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 76,
+        "y": 466.046875,
+        "width": 238,
+        "height": 132,
+        "right": 314,
+        "bottom": 598.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 162,
+            "y": 485.765625,
+            "width": 143,
+            "height": 18.1875,
+            "right": 305,
+            "bottom": 503.953125
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 162,
+            "y": 506.953125,
+            "width": 143,
+            "height": 33.59375,
+            "right": 305,
+            "bottom": 540.546875
+          },
+          {
+            "text": "↘少しずつ傾けて、カップを目指そう。",
+            "x": 162,
+            "y": 543.546875,
+            "width": 143,
+            "height": 34.78125,
+            "right": 305,
+            "bottom": 578.328125
+          }
+        ],
+        "hint": "↘少しずつ傾けて、カップを目指そう。",
+        "arrow": "↘"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "390x700-tutorial3-waiting",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 67,
+        "y": 191.046875,
+        "width": 256,
+        "height": 256,
+        "right": 323,
+        "bottom": 447.046875
+      },
+      "nextContentTop": 466.046875,
+      "strip": {
+        "x": 105.75,
+        "y": 449.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 284.25,
+        "bottom": 463.046875,
+        "layer": {
+          "x": 70,
+          "y": 449.046875,
+          "width": 250,
+          "height": 14,
+          "right": 320,
+          "bottom": 463.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 730,
+          "lowerHalfChanged": 363,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 76,
+        "y": 466.046875,
+        "width": 238,
+        "height": 132,
+        "right": 314,
+        "bottom": 598.046875,
+        "texts": [
+          {
+            "text": "傾けて、道をつくろう",
+            "x": 162,
+            "y": 477.0625,
+            "width": 143,
+            "height": 18.1875,
+            "right": 305,
+            "bottom": 495.25
+          },
+          {
+            "text": "球と戸は同じ傾き。綿で球を待たせよう。",
+            "x": 162,
+            "y": 498.25,
+            "width": 143,
+            "height": 33.59375,
+            "right": 305,
+            "bottom": 531.84375
+          },
+          {
+            "text": "↘1の戸の左が空いた。少し右下に傾けて通ろう。",
+            "x": 162,
+            "y": 534.84375,
+            "width": 143,
+            "height": 52.171875,
+            "right": 305,
+            "bottom": 587.015625
+          }
+        ],
+        "hint": "↘1の戸の左が空いた。少し右下に傾けて通ろう。",
+        "arrow": "↘"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "390x700-tutorial3-active",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "btn-tutorial-demo",
+      "board": {
+        "x": 67,
+        "y": 191.046875,
+        "width": 256,
+        "height": 256,
+        "right": 323,
+        "bottom": 447.046875
+      },
+      "nextContentTop": 466.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 76,
+        "y": 466.046875,
+        "width": 238,
+        "height": 132,
+        "right": 314,
+        "bottom": 598.046875,
+        "texts": [
+          {
+            "text": "傾けて、道をつくろう",
+            "x": 162,
+            "y": 477.0625,
+            "width": 143,
+            "height": 18.1875,
+            "right": 305,
+            "bottom": 495.25
+          },
+          {
+            "text": "球と戸は同じ傾き。綿で球を待たせよう。",
+            "x": 162,
+            "y": 498.25,
+            "width": 143,
+            "height": 33.59375,
+            "right": 305,
+            "bottom": 531.84375
+          },
+          {
+            "text": "→1の戸が右へ動くと左が空く。少し右に傾けよう。",
+            "x": 162,
+            "y": 534.84375,
+            "width": 143,
+            "height": 52.171875,
+            "right": 305,
+            "bottom": 587.015625
+          }
+        ],
+        "hint": "→1の戸が右へ動くと左が空く。少し右に傾けよう。",
+        "arrow": "→"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "同じ傾きで球と壁を動かして、カップへ。"
+    },
+    {
+      "label": "390x700-tutorial3-clear",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "btn-next",
+      "board": {
+        "x": 67,
+        "y": 191.046875,
+        "width": 256,
+        "height": 256,
+        "right": 323,
+        "bottom": 447.046875
+      },
+      "nextContentTop": 466.046875,
+      "strip": null,
+      "intro": null,
+      "lesson": {
+        "x": 76,
+        "y": 466.046875,
+        "width": 238,
+        "height": 132,
+        "right": 314,
+        "bottom": 598.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 162,
+            "y": 485.765625,
+            "width": 143,
+            "height": 18.1875,
+            "right": 305,
+            "bottom": 503.953125
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 162,
+            "y": 506.953125,
+            "width": 143,
+            "height": 33.59375,
+            "right": 305,
+            "bottom": 540.546875
+          },
+          {
+            "text": "→少しずつ傾けて、カップを目指そう。",
+            "x": 162,
+            "y": 543.546875,
+            "width": 143,
+            "height": 34.78125,
+            "right": 305,
+            "bottom": 578.328125
+          }
+        ],
+        "hint": "→少しずつ傾けて、カップを目指そう。",
+        "arrow": "→"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "オレンジのビー玉を、カップへ。"
+    },
+    {
+      "label": "393x740-final-waiting",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "BODY",
+      "board": {
+        "x": 48.5,
+        "y": 191.046875,
+        "width": 296,
+        "height": 296,
+        "right": 344.5,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": {
+        "x": 107.25,
+        "y": 489.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 285.75,
+        "bottom": 503.046875,
+        "layer": {
+          "x": 51.5,
+          "y": 489.046875,
+          "width": 290,
+          "height": 14,
+          "right": 341.5,
+          "bottom": 503.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 742,
+          "lowerHalfChanged": 372,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 57.5,
+        "y": 506.046875,
+        "width": 278,
+        "height": 132,
+        "right": 335.5,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 143.5,
+            "y": 534.15625,
+            "width": 183,
+            "height": 18.1875,
+            "right": 326.5,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 143.5,
+            "y": 555.34375,
+            "width": 183,
+            "height": 16.796875,
+            "right": 326.5,
+            "bottom": 572.140625
+          },
+          {
+            "text": "→カップを目指そう。少し右に傾けて道を進もう。",
+            "x": 143.5,
+            "y": 575.140625,
+            "width": 183,
+            "height": 34.78125,
+            "right": 326.5,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "→カップを目指そう。少し右に傾けて道を進もう。",
+        "arrow": "→"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "360x740-final-waiting",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "BODY",
+      "board": {
+        "x": 30,
+        "y": 187.046875,
+        "width": 300,
+        "height": 300,
+        "right": 330,
+        "bottom": 487.046875
+      },
+      "nextContentTop": 506.046875,
+      "strip": {
+        "x": 90.75,
+        "y": 489.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 269.25,
+        "bottom": 503.046875,
+        "layer": {
+          "x": 33,
+          "y": 489.046875,
+          "width": 294,
+          "height": 14,
+          "right": 327,
+          "bottom": 503.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 730,
+          "lowerHalfChanged": 363,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 39,
+        "y": 506.046875,
+        "width": 282,
+        "height": 132,
+        "right": 321,
+        "bottom": 638.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 125,
+            "y": 534.15625,
+            "width": 187,
+            "height": 18.1875,
+            "right": 312,
+            "bottom": 552.34375
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 125,
+            "y": 555.34375,
+            "width": 187,
+            "height": 16.796875,
+            "right": 312,
+            "bottom": 572.140625
+          },
+          {
+            "text": "→カップを目指そう。少し右に傾けて道を進もう。",
+            "x": 125,
+            "y": 575.140625,
+            "width": 187,
+            "height": 34.78125,
+            "right": 312,
+            "bottom": 609.921875
+          }
+        ],
+        "hint": "→カップを目指そう。少し右に傾けて道を進もう。",
+        "arrow": "→"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "390x700-final-waiting",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "BODY",
+      "board": {
+        "x": 67,
+        "y": 191.046875,
+        "width": 256,
+        "height": 256,
+        "right": 323,
+        "bottom": 447.046875
+      },
+      "nextContentTop": 466.046875,
+      "strip": {
+        "x": 105.75,
+        "y": 449.046875,
+        "width": 178.5,
+        "height": 14,
+        "right": 284.25,
+        "bottom": 463.046875,
+        "layer": {
+          "x": 70,
+          "y": 449.046875,
+          "width": 250,
+          "height": 14,
+          "right": 320,
+          "bottom": 463.046875
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": true,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見てから、少し傾けてスタート。",
+        "pixels": {
+          "width": 180,
+          "height": 15,
+          "changed": 730,
+          "lowerHalfChanged": 363,
+          "boundary": "Browser screenshot of the caption compared with only its text visibility hidden. Lower-half changed pixels establish that sibling backgrounds do not mask the lower glyphs; no exact screenshot baseline."
+        }
+      },
+      "intro": null,
+      "lesson": {
+        "x": 76,
+        "y": 466.046875,
+        "width": 238,
+        "height": 132,
+        "right": 314,
+        "bottom": 598.046875,
+        "texts": [
+          {
+            "text": "ころがしてみよう",
+            "x": 162,
+            "y": 477.0625,
+            "width": 143,
+            "height": 18.1875,
+            "right": 305,
+            "bottom": 495.25
+          },
+          {
+            "text": "傾けた方へ、球が転がる。",
+            "x": 162,
+            "y": 498.25,
+            "width": 143,
+            "height": 33.59375,
+            "right": 305,
+            "bottom": 531.84375
+          },
+          {
+            "text": "→カップを目指そう。少し右に傾けて道を進もう。",
+            "x": 162,
+            "y": 534.84375,
+            "width": 143,
+            "height": 52.171875,
+            "right": 305,
+            "bottom": 587.015625
+          }
+        ],
+        "hint": "→カップを目指そう。少し右に傾けて道を進もう。",
+        "arrow": "→"
+      },
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "端末を傾けて、カップへ。"
+    },
+    {
+      "label": "393x740-floor-intro",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 24.5,
+        "y": 191.046875,
+        "width": 344,
+        "height": 344,
+        "right": 368.5,
+        "bottom": 535.046875
+      },
+      "nextContentTop": 554.046875,
+      "strip": {
+        "x": 56.75,
+        "y": 252.4375,
+        "width": 279.5,
+        "height": 38,
+        "right": 336.25,
+        "bottom": 290.4375,
+        "layer": {
+          "x": 35.5,
+          "y": 202.046875,
+          "width": 322,
+          "height": 88.390625,
+          "right": 357.5,
+          "bottom": 290.4375
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": false,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見ながら、持ち方を整えよう。"
+      },
+      "intro": {
+        "x": 101,
+        "y": 202.046875,
+        "width": 191,
+        "height": 45.390625,
+        "right": 292,
+        "bottom": 247.4375
+      },
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "盤面の中心から、進みたい方向を押し続けます。"
+    },
+    {
+      "label": "360x740-floor-intro",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 10,
+        "y": 187.046875,
+        "width": 340,
+        "height": 340,
+        "right": 350,
+        "bottom": 527.046875
+      },
+      "nextContentTop": 546.046875,
+      "strip": {
+        "x": 40.25,
+        "y": 248.4375,
+        "width": 279.5,
+        "height": 38,
+        "right": 319.75,
+        "bottom": 286.4375,
+        "layer": {
+          "x": 21,
+          "y": 198.046875,
+          "width": 318,
+          "height": 88.390625,
+          "right": 339,
+          "bottom": 286.4375
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": false,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見ながら、持ち方を整えよう。"
+      },
+      "intro": {
+        "x": 84.5,
+        "y": 198.046875,
+        "width": 191,
+        "height": 45.390625,
+        "right": 275.5,
+        "bottom": 243.4375
+      },
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "盤面の中心から、進みたい方向を押し続けます。"
+    },
+    {
+      "label": "390x700-floor-intro",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 49,
+        "y": 203.84375,
+        "width": 292,
+        "height": 292,
+        "right": 341,
+        "bottom": 495.84375
+      },
+      "nextContentTop": 514.84375,
+      "strip": {
+        "x": 60,
+        "y": 265.234375,
+        "width": 270,
+        "height": 47,
+        "right": 330,
+        "bottom": 312.234375,
+        "layer": {
+          "x": 60,
+          "y": 214.84375,
+          "width": 270,
+          "height": 97.390625,
+          "right": 330,
+          "bottom": 312.234375
+        },
+        "clippedBy": [],
+        "occludedAt": [],
+        "awaiting": false,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見ながら、持ち方を整えよう。"
+      },
+      "intro": {
+        "x": 99.5,
+        "y": 214.84375,
+        "width": 191,
+        "height": 45.390625,
+        "right": 290.5,
+        "bottom": 260.234375
+      },
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "盤面の中心から、進みたい方向を押し続けます。"
+    }
+  ],
+  "sensor": {
+    "automaticCalibration": {
+      "beta": 30,
+      "gamma": 0,
+      "observedByMs": 600,
+      "observationIntervalMs": 100,
+      "requiredStableSpanMs": 500
+    },
+    "jitter": {
+      "durationMs": 5000,
+      "betaAmplitudeDeg": 1,
+      "gammaAmplitudeDeg": 1,
+      "unchanged": true
+    },
+    "intentSamples": [
+      {
+        "ms": 20,
+        "awaitingStart": true,
+        "actor": {
+          "x": 0.5,
+          "y": 0.5,
+          "vx": 0,
+          "vy": 0,
+          "r": 0.275
+        },
+        "timeMs": 0
+      },
+      {
+        "ms": 40,
+        "awaitingStart": true,
+        "actor": {
+          "x": 0.5,
+          "y": 0.5,
+          "vx": 0,
+          "vy": 0,
+          "r": 0.275
+        },
+        "timeMs": 0
+      },
+      {
+        "ms": 60,
+        "awaitingStart": true,
+        "actor": {
+          "x": 0.5,
+          "y": 0.5,
+          "vx": 0,
+          "vy": 0,
+          "r": 0.275
+        },
+        "timeMs": 0
+      },
+      {
+        "ms": 80,
+        "awaitingStart": true,
+        "actor": {
+          "x": 0.5,
+          "y": 0.5,
+          "vx": 0,
+          "vy": 0,
+          "r": 0.275
+        },
+        "timeMs": 0
+      },
+      {
+        "ms": 100,
+        "awaitingStart": true,
+        "actor": {
+          "x": 0.5,
+          "y": 0.5,
+          "vx": 0,
+          "vy": 0,
+          "r": 0.275
+        },
+        "timeMs": 0
+      },
+      {
+        "ms": 120,
+        "awaitingStart": false,
+        "actor": {
+          "x": 0.5,
+          "y": 0.5,
+          "vx": 0,
+          "vy": 0,
+          "r": 0.275
+        },
+        "timeMs": 0
+      }
+    ],
+    "resumeWaiting": {
+      "durationMs": 1500,
+      "momentum": {
+        "x": 0.5,
+        "y": 0.5945056928061058,
+        "vx": 0,
+        "vy": 0.7006220098917668,
+        "r": 0.275
+      },
+      "frozen": true
+    }
+  },
+  "calibration": {
+    "pausedManual": {
+      "adopted": {
+        "beta": 40,
+        "gamma": 5
+      },
+      "stayedPaused": true,
+      "mode": "tilt"
+    },
+    "settingsManual": {
+      "adopted": {
+        "beta": 35,
+        "gamma": -2
+      },
+      "existingButtonReused": true,
+      "mode": "tilt"
+    },
+    "noisyManual": {
+      "lowAmplitudeDeg": 1.5,
+      "waitMs": 4000,
+      "autoRemainedPending": true,
+      "countdownFrozen": true,
+      "highAmplitudeDeg": 10,
+      "highRejected": true,
+      "adopted": {
+        "beta": 30,
+        "gamma": 0
+      },
+      "mode": "tilt"
+    }
+  },
+  "tutorials": [
+    {
+      "profile": "393x740",
+      "lesson": 1,
+      "hint": {
+        "id": "material-0-0-上右",
+        "phase": "route",
+        "target": {
+          "x": 1.5,
+          "y": 0.5
+        },
+        "direction": {
+          "x": 0.45,
+          "y": -0.23458228226323607
+        },
+        "text": "カップを目指そう。少し上右に傾けて道を進もう。"
+      },
+      "displayed": "↗カップを目指そう。少し上右に傾けて道を進もう。",
+      "arrow": "↗",
+      "waitingFrozen": true,
+      "replayWhileWaiting": true
+    },
+    {
+      "profile": "393x740",
+      "lesson": 2,
+      "hint": {
+        "id": "route-0-右上",
+        "phase": "route",
+        "text": "カップへ続く入口へ。少し右上に傾けよう。",
+        "target": {
+          "x": 1.4000000000000004,
+          "y": 1.3499999999999996
+        },
+        "direction": {
+          "x": 0.5850000000000001,
+          "y": -0.5603882088848048
+        }
+      },
+      "displayed": "↗カップへ続く入口へ。少し右上に傾けよう。",
+      "arrow": "↗",
+      "waitingFrozen": true,
+      "replayWhileWaiting": true
+    },
+    {
+      "profile": "393x740",
+      "lesson": 3,
+      "hint": {
+        "id": "open-gate-1",
+        "phase": "open",
+        "text": "1の戸が下へ動くと上が空く。少し下に傾けよう。",
+        "target": {
+          "x": 5.5,
+          "y": 2.605
+        },
+        "direction": {
+          "x": 0,
+          "y": 0.7
+        }
+      },
+      "displayed": "↓1の戸が下へ動くと上が空く。少し下に傾けよう。",
+      "arrow": "↓",
+      "waitingFrozen": true,
+      "replayWhileWaiting": true
+    },
+    {
+      "profile": "360x740",
+      "lesson": 1,
+      "hint": {
+        "id": "material-0-0-上右",
+        "phase": "route",
+        "target": {
+          "x": 1.5,
+          "y": 0.5
+        },
+        "direction": {
+          "x": 0.45,
+          "y": -0.23458228226323607
+        },
+        "text": "カップを目指そう。少し上右に傾けて道を進もう。"
+      },
+      "displayed": "↗カップを目指そう。少し上右に傾けて道を進もう。",
+      "arrow": "↗",
+      "waitingFrozen": true,
+      "replayWhileWaiting": true
+    },
+    {
+      "profile": "360x740",
+      "lesson": 2,
+      "hint": {
+        "id": "route-0-右下",
+        "phase": "route",
+        "text": "カップへ続く入口へ。少し右下に傾けよう。",
+        "target": {
+          "x": 5.65,
+          "y": 1.4
+        },
+        "direction": {
+          "x": 0.5850000000000001,
+          "y": 0.5090709703798334
+        }
+      },
+      "displayed": "↘カップへ続く入口へ。少し右下に傾けよう。",
+      "arrow": "↘",
+      "waitingFrozen": true,
+      "replayWhileWaiting": true
+    },
+    {
+      "profile": "360x740",
+      "lesson": 3,
+      "hint": {
+        "id": "open-gate-1",
+        "phase": "open",
+        "text": "1の戸が右へ動くと左が空く。少し右に傾けよう。",
+        "target": {
+          "x": 2.6050000000000004,
+          "y": 1.5
+        },
+        "direction": {
+          "x": 0.7,
+          "y": 0
+        }
+      },
+      "displayed": "→1の戸が右へ動くと左が空く。少し右に傾けよう。",
+      "arrow": "→",
+      "waitingFrozen": true,
+      "replayWhileWaiting": true
+    },
+    {
+      "profile": "390x700",
+      "lesson": 1,
+      "hint": {
+        "id": "material-0-0-上右",
+        "phase": "route",
+        "target": {
+          "x": 1.5,
+          "y": 0.5
+        },
+        "direction": {
+          "x": 0.45,
+          "y": -0.23458228226323607
+        },
+        "text": "カップを目指そう。少し上右に傾けて道を進もう。"
+      },
+      "displayed": "↗カップを目指そう。少し上右に傾けて道を進もう。",
+      "arrow": "↗",
+      "waitingFrozen": true,
+      "replayWhileWaiting": true
+    },
+    {
+      "profile": "390x700",
+      "lesson": 2,
+      "hint": {
+        "id": "route-0-右下",
+        "phase": "route",
+        "text": "カップへ続く入口へ。少し右下に傾けよう。",
+        "target": {
+          "x": 5.65,
+          "y": 1.4
+        },
+        "direction": {
+          "x": 0.5850000000000001,
+          "y": 0.5146774151279623
+        }
+      },
+      "displayed": "↘カップへ続く入口へ。少し右下に傾けよう。",
+      "arrow": "↘",
+      "waitingFrozen": true,
+      "replayWhileWaiting": true
+    },
+    {
+      "profile": "390x700",
+      "lesson": 3,
+      "hint": {
+        "id": "open-gate-1",
+        "phase": "open",
+        "text": "1の戸が右へ動くと左が空く。少し右に傾けよう。",
+        "target": {
+          "x": 2.6050000000000004,
+          "y": 1.5
+        },
+        "direction": {
+          "x": 0.7,
+          "y": 0
+        }
+      },
+      "displayed": "→1の戸が右へ動くと左が空く。少し右に傾けよう。",
+      "arrow": "→",
+      "waitingFrozen": true,
+      "replayWhileWaiting": true
+    }
+  ],
+  "records": {
+    "zero": {
+      "oldZeroHidden": true,
+      "badgeHidden": true,
+      "bytesPreserved": true,
+      "saveFailureShown": false
+    },
+    "oneStage": {
+      "newBest": true,
+      "savedStages": 1,
+      "separatePositiveAndNormalRecordsPreserved": true
+    }
+  },
+  "pointer": {
+    "nativePointerMovement": true,
+    "newZeroResultDoesNotCreateRecords": true
+  },
+  "selectedCases": [
+    "primary",
+    "360x740",
+    "390x700",
+    "calibration",
+    "pointer",
+    "waiting"
+  ],
+  "completedCases": [
+    "360x740",
+    "390x700",
+    "calibration",
+    "pointer",
+    "primary",
+    "waiting"
+  ],
+  "base": "https://corogalism.sikumilab.com/",
+  "materialContact": {
+    "profile": "390x700",
+    "material": "leaf",
+    "actualPickupAndExplanation": true,
+    "fits132px": true
+  }
+}

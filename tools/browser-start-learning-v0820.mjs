@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 const { chromium } = await import(process.env.PLAYWRIGHT_MODULE || 'file:///C:/Users/user/Documents/AI連携ゲーム/.codex-browser/node_modules/playwright/index.mjs');
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const output = resolve(process.env.START_OUTPUT || resolve(root, 'docs/verification/v0.8.20/browser-local'));
-const selectedCases = new Set((process.env.START_CASES || 'primary,360x740,390x700,calibration,pointer').split(',').map(value => value.trim()).filter(Boolean));
+const selectedCases = new Set((process.env.START_CASES || 'primary,360x740,390x700,calibration,pointer,waiting').split(',').map(value => value.trim()).filter(Boolean));
 const focused = Boolean(process.env.START_CASES);
 let base = process.env.BASE_URL, server, browser, activePage;
 const keys = ['corogalism-run-bests-puzzle-v1-easy', 'corogalism-run-bests-puzzle-v1'];
