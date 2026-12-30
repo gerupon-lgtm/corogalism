@@ -21,6 +21,11 @@ export function createSettingsScreen(root) {
       modeTilt.disabled = !available;
       note.textContent = available ? '' : reason || '';
     },
+    setCalibrationHelp(waiting,available){
+      const label=waiting?'今の持ち方を基準にする':'基準をとり直す';
+      if(calBtn.textContent!==label)calBtn.textContent=label;
+      calBtn.disabled=waiting?!available:modeTilt.disabled||modePointer.getAttribute('aria-pressed')==='true';
+    },
     render(settings) {
       paintMode(settings.mode);
       calBtn.disabled = settings.mode !== 'tilt' || modeTilt.disabled;

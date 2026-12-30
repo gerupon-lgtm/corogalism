@@ -1,0 +1,7 @@
+{
+  "case": "calibration",
+  "status": "passed before a later pointer-case assertion stopped the selected run",
+  "evidenceSource": { "kind": "extracted from the stopped run's tool output", "boundary": "The printed failure-report excerpt contained completedCases:[calibration] and the following noisyManual values. The original failure file was subsequently overwritten by later focused runs; no complete selected-run success is claimed." },
+  "noisyManual": { "lowAmplitudeDeg": 1.5, "waitMs": 4000, "autoRemainedPending": true, "countdownFrozen": true, "highAmplitudeDeg": 10, "highRejected": true, "adopted": { "beta": 30, "gamma": 0 }, "mode": "tilt" },
+  "physicalDeviceAcceptance": false
+}

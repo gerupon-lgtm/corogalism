@@ -16,4 +16,5 @@ test('勢いが強い時の案内は逆方向へのブレーキになり、文�
  const maze=createTutorialStage().maze;
  const normal=materialTutorialHint(maze,{x:.5,y:.5,vx:0,vy:0}),fast=materialTutorialHint(maze,{x:.5,y:.5,vx:6,vy:0});
  assert.ok(normal.direction.x>0);assert.match(normal.text,/右/);assert.ok(fast.direction.x<0);assert.match(fast.text,/左/);
+ assert.match(normal.text,/カップ/);assert.match(fast.text,/勢い.*減速/);
 });

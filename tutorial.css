@@ -35,3 +35,8 @@ body[data-game-mode="tutorial"] .tutorial-lesson{position:relative;height:132px;
 @media(prefers-reduced-motion:no-preference){.tutorial-complete h2{animation:tutorial-done .35s ease-out}@keyframes tutorial-done{from{transform:scale(.95);opacity:.6}to{transform:scale(1);opacity:1}}}
 @media(max-height:720px){.tutorial-intro{padding:12px;gap:6px}.tutorial-intro .tutorial-hold{width:136px;max-height:100px}.tutorial-trailer canvas{width:76px}.tutorial-intro .tutorial-instruction{padding:7px;gap:5px}}
 @media(max-width:360px){.tutorial-lesson .tutorial-message,.tutorial-lesson.is-puzzle-course .tutorial-message{grid-template-columns:70px minmax(0,1fr);gap:7px}.tutorial-lesson .tutorial-example canvas{width:70px;height:55px}.tutorial-lesson h2,.tutorial-lesson.is-puzzle-course h2{font-size:14px}.tutorial-lesson .tutorial-text{gap:3px}.tutorial-trailer{gap:6px}}
+/* 画面幅ではなく、短い画面で縮んだ実際の盤面幅にも合わせる。 */
+.compact-play-band .tutorial-lesson .tutorial-message,.compact-play-band .tutorial-lesson.is-puzzle-course .tutorial-message{grid-template-columns:70px minmax(0,1fr);gap:7px}
+.compact-play-band .tutorial-lesson .tutorial-example canvas{width:70px;height:55px}
+.compact-play-band .tutorial-lesson h2,.compact-play-band .tutorial-lesson.is-puzzle-course h2{font-size:14px}
+.compact-play-band .tutorial-lesson .tutorial-text{gap:3px}

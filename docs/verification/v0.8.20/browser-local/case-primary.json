@@ -1,0 +1,10 @@
+{
+  "case": "primary",
+  "viewport": "393x740",
+  "status": "passed within a partial overall execution",
+  "evidenceSource": { "executionSession": 3664, "kind": "execution log summary", "boundary": "This sequential run completed primary and 360x740, then stopped at a later 390x700 text-layout assertion. The original full primary state JSON was overwritten by later focused failure reports; this file summarizes assertions already passed and does not recreate missing raw states." },
+  "checksPassed": ["automatic stable calibration", "five-second beta/gamma jitter leaves body, time and walls unchanged", "fresh deliberate input releases gate and actual movement starts clock", "pause/countdown input does not carry into resume", "waiting preserves body velocity and time", "fresh input resumes", "paused manual calibration", "settings existing-button manual calibration", "zero-stage result has no new-best badge or save error and preserves stored bytes", "one-stage new best keeps separate existing positive records", "three tutorial lessons, replay during waiting, generated directions and clear flow"],
+  "laterChangesNotRetestedAsFullPrimary": ["initial tutorial hint initialization", "compact-card typography", "gate explanation shortening", "waiting-caption clipping and stacking"],
+  "laterChangesCheckedSeparately": ["case-390x700.json", "case-waiting.json"],
+  "fullFinalSourceBrowserRun": false
+}

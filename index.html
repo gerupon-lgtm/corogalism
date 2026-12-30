@@ -10,10 +10,11 @@
 <meta name="theme-color" content="#0f1513">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="apple-touch-icon" href="assets/pwa/icon-192.png">
-<link rel="stylesheet" href="style.css?v=0.8.19">
-<link rel="stylesheet" href="home.css?v=0.8.19">
-<link rel="stylesheet" href="play-layout.css?v=0.8.19">
-<link rel="stylesheet" href="tutorial.css?v=0.8.19">
+<link rel="stylesheet" href="style.css?v=0.8.20">
+<link rel="stylesheet" href="home.css?v=0.8.20">
+<link rel="stylesheet" href="play-layout.css?v=0.8.20">
+<link rel="stylesheet" href="tutorial.css?v=0.8.20">
+<link rel="stylesheet" href="start-flow.css?v=0.8.20">
 </head>
 <body data-screen="mode">
 <div class="wrap">
@@ -26,7 +27,7 @@
         <span class="brand-word">Corogalism</span>
       </h1>
       <p class="brand-tagline">A SMALL MAZE<br>A BIG FEELING</p>
-      <span class="badge">v0.8.19</span>
+      <span class="badge">v0.8.20</span>
       </div>
       <p class="sub" id="dev-note" hidden>開発中の技術検証です（フェーズ2）</p>
     </div>
@@ -79,9 +80,9 @@
     </div>
     <div id="countdown-layer" class="countdown-layer" role="status" aria-live="polite" hidden>
       <div id="floor-intro" class="floor-intro" hidden><canvas width="240" height="96" aria-hidden="true"></canvas><strong></strong><p></p></div>
-      <div class="countdown-medallion"><span class="countdown-label">READY</span><strong id="countdown-number">3</strong><span class="countdown-caption" id="countdown-caption">まもなくスタート</span><button id="btn-calibration-pointer" type="button" hidden>タッチで遊ぶ</button></div>
+      <div class="countdown-medallion"><span class="countdown-label">READY</span><strong id="countdown-number">3</strong><span class="countdown-caption" id="countdown-caption" role="status">まもなくスタート</span><button id="btn-calibration-accept" type="button" hidden>今の持ち方を基準にする</button><button id="btn-calibration-pointer" type="button" hidden>タッチで遊ぶ</button></div>
     </div>
-    <div id="board-overlay" class="board-overlay" hidden><div class="pause-card"><span id="board-status"></span><button id="btn-pause-calibrate" type="button">この角度を基準にする</button><button id="btn-pause-guide" type="button">あそびのガイド</button><button id="btn-resume" type="button">▶ 再開</button></div></div>
+    <div id="board-overlay" class="board-overlay" hidden><div class="pause-card"><span id="board-status"></span><button id="btn-pause-calibrate" type="button">この角度を基準にする</button><button id="btn-pause-calibration-accept" type="button" hidden>今の持ち方を基準にする</button><button id="btn-pause-guide" type="button">あそびのガイド</button><button id="btn-resume" type="button">▶ 再開</button></div></div>
   </div>
   <p class="cap" id="play-hint" hidden>オレンジのビー玉を、右下のカップへ。</p>
 
@@ -213,6 +214,6 @@
     <button class="ghost" id="btn-end-confirm" type="button">終了して結果を見る</button>
   </div>
 </dialog>
-<script type="module" src="src/main.js?v=0.8.19"></script>
+<script type="module" src="src/main.js?v=0.8.20"></script>
 </body>
 </html>

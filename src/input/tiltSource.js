@@ -20,6 +20,11 @@ export function createTiltSource({ canCalibrate = () => true, onCalibrated = () 
   let getMaxAngle = () => 25;
   const stable = createStableCalibration();
 
+  function acceptCalibration(measured){
+    calibration={...measured};pendingCalibration=false;stable.reset();
+    onCalibrated({...calibration});
+  }
+
   function isSupported() {
     return typeof window !== 'undefined' && typeof window.DeviceOrientationEvent !== 'undefined';
   }
@@ -50,9 +55,7 @@ export function createTiltSource({ canCalibrate = () => true, onCalibrated = () 
       if (!canCalibrate()) { stable.reset(); return; }
       const measured = stable.sample(beta, gamma, performance.now());
       if (!measured) return;
-      calibration = measured;
-      pendingCalibration = false;
-      onCalibrated({ ...calibration });
+      acceptCalibration(measured);
     }
 
     let dBeta = beta - calibration.beta;
@@ -70,6 +73,14 @@ export function createTiltSource({ canCalibrate = () => true, onCalibrated = () 
     get supported() { return isSupported(); },
     get receiving() { return receiving; },
     get needsCalibration() { return pendingCalibration || !calibration; },
+    get canAcceptCalibration(){return (pendingCalibration||!calibration)&&canCalibrate()&&Boolean(stable.recent(performance.now()));},
+    /** 自動確定が長引いたときに、本人が最近の持ち方を採用する。 */
+    acceptRecentCalibration(){
+      if(!(pendingCalibration||!calibration)||!canCalibrate())return false;
+      const measured=stable.recent(performance.now());
+      if(!measured)return false;
+      acceptCalibration(measured);return true;
+    },
     needsPermission,
     requestPermission,
 

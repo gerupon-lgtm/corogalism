@@ -1,4 +1,4 @@
-self.PRECACHE_VERSION = '4da080139c9bb444';
+self.PRECACHE_VERSION = 'cb72b64d96fe346c';
 self.PRECACHE_FILES = [
   "assets/audio/bgm-force.wav",
   "assets/audio/bgm-puzzle.wav",
@@ -64,6 +64,7 @@ self.PRECACHE_FILES = [
   "src/input/portraitLock.js",
   "src/input/screenWakeLock.js",
   "src/input/stableCalibration.js",
+  "src/input/startIntent.js",
   "src/input/tiltSource.js",
   "src/input/tiltVector.js",
   "src/lab/ballBoot.js",
@@ -135,6 +136,7 @@ self.PRECACHE_FILES = [
   "src/world/stageFeatures.js",
   "src/world/themes.js",
   "src/world/tutorialStage.js",
+  "start-flow.css",
   "style.css",
   "tutorial.css"
 ];

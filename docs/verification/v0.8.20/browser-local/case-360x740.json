@@ -1,0 +1,8 @@
+{
+  "case": "360x740",
+  "status": "passed within a partial overall execution",
+  "evidenceSource": { "executionSession": 3664, "kind": "execution log summary", "boundary": "The sequential run completed this three-lesson profile before stopping in the following 390x700 profile. No original standalone state JSON remains; this is a summary of passed assertions, not a reconstructed raw report." },
+  "checksPassed": ["three actual tutorial lessons", "waiting freezes ball and moving walls", "replay works during waiting", "132px explanation bounds", "generated hint and arrow agree", "clear and next-button progression", "no document scrolling or header shift"],
+  "finalWaitingDisplayCheckedBy": "case-waiting.json",
+  "fullFinalSourceBrowserRun": false
+}

@@ -1,0 +1,226 @@
+{
+  "version": "0.8.20",
+  "boundary": "Chrome with simulated beta/gamma orientation events, virtual clock, isolated localStorage and service workers blocked. Existing debug teleports accelerate tutorial/progression checks. Not physical-device sensitivity, fatigue, sensor accuracy or human comprehension acceptance.",
+  "errors": [],
+  "layouts": [
+    {
+      "label": "393x740-floor-intro",
+      "width": 393,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 365,
+        "height": 31.046875,
+        "right": 379,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 24.5,
+        "y": 191.046875,
+        "width": 344,
+        "height": 344,
+        "right": 368.5,
+        "bottom": 535.046875
+      },
+      "nextContentTop": 554.046875,
+      "strip": {
+        "x": 56.75,
+        "y": 252.4375,
+        "width": 279.5,
+        "height": 38,
+        "right": 336.25,
+        "bottom": 290.4375,
+        "layer": {
+          "x": 35.5,
+          "y": 202.046875,
+          "width": 322,
+          "height": 88.390625,
+          "right": 357.5,
+          "bottom": 290.4375
+        },
+        "awaiting": false,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見ながら、持ち方を整えよう。"
+      },
+      "intro": {
+        "x": 101,
+        "y": 202.046875,
+        "width": 191,
+        "height": 45.390625,
+        "right": 292,
+        "bottom": 247.4375
+      },
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "盤面の中心から、進みたい方向を押し続けます。"
+    },
+    {
+      "label": "360x740-floor-intro",
+      "width": 360,
+      "height": 740,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 740,
+        "clientHeight": 740,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 740,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 10,
+        "y": 14,
+        "width": 340,
+        "height": 31.046875,
+        "right": 350,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 10,
+        "y": 187.046875,
+        "width": 340,
+        "height": 340,
+        "right": 350,
+        "bottom": 527.046875
+      },
+      "nextContentTop": 546.046875,
+      "strip": {
+        "x": 40.25,
+        "y": 248.4375,
+        "width": 279.5,
+        "height": 38,
+        "right": 319.75,
+        "bottom": 286.4375,
+        "layer": {
+          "x": 21,
+          "y": 198.046875,
+          "width": 318,
+          "height": 88.390625,
+          "right": 339,
+          "bottom": 286.4375
+        },
+        "awaiting": false,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見ながら、持ち方を整えよう。"
+      },
+      "intro": {
+        "x": 84.5,
+        "y": 198.046875,
+        "width": 191,
+        "height": 45.390625,
+        "right": 275.5,
+        "bottom": 243.4375
+      },
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "盤面の中心から、進みたい方向を押し続けます。"
+    },
+    {
+      "label": "390x700-floor-intro",
+      "width": 390,
+      "height": 700,
+      "vertical": 0,
+      "horizontal": 0,
+      "scrollY": 0,
+      "scrollX": 0,
+      "scrolling": {
+        "height": 700,
+        "clientHeight": 700,
+        "top": 0
+      },
+      "visualViewport": {
+        "height": 700,
+        "offsetTop": 0,
+        "pageTop": 0,
+        "scale": 1
+      },
+      "header": {
+        "x": 14,
+        "y": 14,
+        "width": 362,
+        "height": 31.046875,
+        "right": 376,
+        "bottom": 45.046875
+      },
+      "focused": "btn-pause",
+      "board": {
+        "x": 49,
+        "y": 203.84375,
+        "width": 292,
+        "height": 292,
+        "right": 341,
+        "bottom": 495.84375
+      },
+      "nextContentTop": 514.84375,
+      "strip": {
+        "x": 60,
+        "y": 265.234375,
+        "width": 270,
+        "height": 47,
+        "right": 330,
+        "bottom": 312.234375,
+        "layer": {
+          "x": 60,
+          "y": 214.84375,
+          "width": 270,
+          "height": 97.390625,
+          "right": 330,
+          "bottom": 312.234375
+        },
+        "awaiting": false,
+        "background": "rgba(0, 0, 0, 0)",
+        "caption": "道を見ながら、持ち方を整えよう。"
+      },
+      "intro": {
+        "x": 99.5,
+        "y": 214.84375,
+        "width": 191,
+        "height": 45.390625,
+        "right": 290.5,
+        "bottom": 260.234375
+      },
+      "lesson": null,
+      "canvasLabel": "7×7の迷路。オレンジのビー玉をカップへ導きます",
+      "playHint": "盤面の中心から、進みたい方向を押し続けます。"
+    }
+  ],
+  "sensor": {},
+  "calibration": {},
+  "tutorials": [],
+  "records": {},
+  "pointer": {
+    "nativePointerMovement": true,
+    "newZeroResultDoesNotCreateRecords": true
+  },
+  "selectedCases": [
+    "pointer"
+  ],
+  "completedCases": [
+    "pointer"
+  ],
+  "base": "http://127.0.0.1:53958/"
+}

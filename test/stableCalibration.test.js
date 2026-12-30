@@ -30,3 +30,17 @@ test('中断時のresetで以前の測定時間を捨てる', () => {
   for (let i = 0; i < 5; i++) sampler.sample(20, 10, i * 100);
   sampler.reset(); assert.equal(sampler.sample(20, 10, 500), null);
 });
+
+test('自動確定しない小さな揺れでも、本人が採用できる最近の平均は取得できる',()=>{
+ const sampler=createStableCalibration();
+ for(let i=0;i<=8;i++)assert.equal(sampler.sample(30+(i%2?1.5:-1.5),0,i*100),null);
+ const recent=sampler.recent(800);assert.ok(recent);assert.ok(Math.abs(recent.beta-30)<.3);
+ assert.equal(sampler.recent(1100),null);sampler.reset();assert.equal(sampler.recent(800),null);
+});
+test('大きな持ち替え・無効値・値の途切れからは手動用の基準も採用しない',()=>{
+ const sampler=createStableCalibration();
+ for(let i=0;i<=8;i++)sampler.sample(20+i*2,0,i*100);
+ assert.equal(sampler.recent(800),null);
+ sampler.sample(NaN,0,900);assert.equal(sampler.recent(900),null);
+ sampler.sample(30,0,1300);assert.equal(sampler.recent(1300),null);
+});

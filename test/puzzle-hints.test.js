@@ -26,6 +26,31 @@ function enterTiming(stage){
  }
  return {hints,actor};
 }
+const axisName=(axis,sign)=>axis==='x'?(sign<0?'左':'右'):(sign<0?'上':'下');
+function openingNames(stage,gate){
+ const portal=stage.puzzle.portals.find(p=>p.id===gate.id),axis=gate.axis;
+ const open=stage.puzzle.anchors.gateStates.open[gate.id],closed=stage.puzzle.anchors.gateStates.closed[gate.id];
+ const sign=Math.sign(open-closed),span=axis==='x'?gate.w:gate.h;
+ // 開き切った戸の中心から見て、実際の通路がどちらにあるかを確認する。
+ const gapSign=Math.sign((portal.from[axis]+portal.to[axis])/2-(open+span/2));
+ assert.equal(gapSign,-sign);
+ return {sign,move:axisName(axis,sign),gap:axisName(axis,gapSign)};
+}
+function enterSequenceGate(stage,id){
+ const hints=createPuzzleHints(stage);
+ for(const operation of stage.puzzle.verificationOperations){
+  if(operation.kind==='route'){
+   for(const point of operation.via)settle(hints,actorAt(point));
+  }else if(operation.kind==='hold'){
+   const number=Number(operation.until.split('-').at(-1)),gate=stage.rackets.find(w=>w.id===`gate-${number}`);
+   const actor=actorAt(stage.puzzle.anchors.waitingPoints[number-1]),hint=settle(hints,actor);
+   if(gate.id===id)return {hints,actor,hint};
+   gate[gate.axis]=stage.puzzle.anchors.gateStates.open[gate.id];
+   settle(hints,actorAt(stage.puzzle.portals.find(p=>p.id===gate.id).to));
+  }
+ }
+ assert.fail(`${id}の待機地点がない`);
+}
 
 test('六つの紹介面は現在位置から日本語の次の操作を案内し、物理を変更しない',()=>{
  for(const kind of kinds){
@@ -40,22 +65,47 @@ test('六つの紹介面は現在位置から日本語の次の操作を案内�
  assert.equal(createPuzzleHints({}).update({actor:actorAt({x:1,y:1})}),null);
 });
 
-test('回転・反転した戸は開く方向に対応し、閉じた戸を通過扱いしない',()=>{
+test('回転・反転した二つの戸は、動く方向と実際に空く側を案内する',()=>{
  const transforms=new Set();
  for(let sample=1;sample<=32;sample++){
   const seed=Math.imul(sample,0x9e3779b9)>>>0;
-  const stage=makeStage('sequence',seed),hints=createPuzzleHints(stage),gate=stage.rackets.find(w=>w.id==='gate-1');
-  const actor=actorAt(stage.puzzle.anchors.waitingPoints[0]);
-  const hint=hints.update({actor,tilt:{x:0,y:0},elapsedMs:16});
-  const sign=Math.sign(stage.puzzle.anchors.gateStates.open[gate.id]-stage.puzzle.anchors.gateStates.closed[gate.id]);
-  assert.equal(hint.phase,'open',`seed ${seed}`);
-  assert.equal(Math.sign(hint.direction[gate.axis]),sign);
-  const name=gate.axis==='x'?(sign<0?'左':'右'):(sign<0?'上':'下');
-  assert.ok(hint.text.includes(name));
+  for(const id of ['gate-1','gate-2']){
+   const stage=makeStage('sequence',seed),gate=stage.rackets.find(w=>w.id===id);
+   const {hints,actor,hint}=enterSequenceGate(stage,id),names=openingNames(stage,gate);
+   assert.equal(hint.phase,'open',`seed ${seed}, ${id}`);
+   assert.equal(Math.sign(hint.direction[gate.axis]),names.sign);
+   assert.ok(hint.text.includes(`${names.move}へ動`),hint.text);
+   assert.ok(hint.text.includes(`${names.gap}が空く`),hint.text);
+   assert.ok(hint.text.indexOf('空く')<hint.text.indexOf('傾け'),hint.text);
+   assert.ok(hint.text.length<=38,hint.text);
+   transforms.add(`${stage.puzzle.rotation}/${stage.puzzle.mirror}`);
+   gate[gate.axis]=stage.puzzle.anchors.gateStates.open[gate.id];
+   const opened=settle(hints,actor);
+   assert.equal(opened.phase,'pass');
+   assert.ok(opened.text.includes(`${names.gap}が空いた`),opened.text);
+  }
+ }
+ assert.equal(transforms.size,8);
+});
+
+test('切り返す戸も全ての回転・反転で、動く向きと残るすき間を取り違えない',()=>{
+ const transforms=new Set();
+ for(let sample=1;sample<=32;sample++){
+  const seed=Math.imul(sample,0x9e3779b9)>>>0,stage=makeStage('timing',seed),{hints,actor}=enterTiming(stage);
+  const gate=stage.rackets.find(w=>w.id==='timing-gate'),portal=stage.puzzle.portals[0],axis=gate.axis;
+  const closed=stage.puzzle.anchors.gateStates.closed[gate.id],names=openingNames(stage,gate),span=axis==='x'?gate.w:gate.h;
+  gate[axis]=closed;
+  assert.equal(hints.update({actor,elapsedMs:16}).phase,'build-momentum');
+  const cut=closed+span/2+names.sign*PUZZLE_HINTS.cutOffset;
+  Object.assign(actor,{...portal.from,[axis]:cut,[axis==='x'?'vx':'vy']:-names.sign*2.8});
+  const hint=hints.update({actor,elapsedMs:16});
+  assert.equal(hint.phase,'cutback');assert.equal(hint.urgent,true);
+  assert.equal(Math.sign(hint.direction[axis]),names.sign);
+  assert.ok(hint.text.includes(`${names.move}へ動`),hint.text);
+  assert.ok(hint.text.includes(`${names.gap}が空く`),hint.text);
+  assert.ok(hint.text.indexOf('空く')<hint.text.indexOf('切り返'),hint.text);
+  assert.ok(hint.text.length<=38,hint.text);
   transforms.add(`${stage.puzzle.rotation}/${stage.puzzle.mirror}`);
-  gate[gate.axis]=stage.puzzle.anchors.gateStates.open[gate.id];
-  const opened=createPuzzleHints(stage).update({actor,elapsedMs:16});
-  assert.notEqual(opened.phase,'open');
  }
  assert.equal(transforms.size,8);
 });
@@ -136,7 +186,7 @@ test('傾きを弱めても前へ滑り続ける球は、落ち着くとは言�
  const actor=actorAt({x:target.x,y:target.y-.8});actor.vy=1.247;
  const hint=createPuzzleHints(stage).update({actor,tilt:{x:0,y:0},elapsedMs:16});
  assert.equal(hint.phase,'coast');
- assert.equal(hint.text,'水平に戻して、球の勢いで進もう。');
+ assert.ok(hint.text.includes('水平')&&hint.text.includes('勢い'));
  assert.deepEqual(hint.direction,{x:0,y:0});
  assert.ok(!hint.text.includes('落ち着かせ'));
 });

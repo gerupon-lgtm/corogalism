@@ -1,0 +1,18 @@
+{
+  "version": "0.8.20",
+  "kind": "aggregate of serial partial and focused local browser executions",
+  "fullFinalSourceBrowserRun": false,
+  "readme": "README.md",
+  "cases": [
+    { "id": "primary", "result": "case-primary.json", "evidence": "prior partial execution log summary" },
+    { "id": "360x740", "result": "case-360x740.json", "evidence": "prior partial execution log summary" },
+    { "id": "390x700", "result": "case-390x700.json", "evidence": "successful focused execution after card and copy fixes" },
+    { "id": "calibration", "result": "case-calibration.json", "evidence": "completed case extracted from tool output before a later case failed" },
+    { "id": "pointer", "result": "results-pointer.json", "evidence": "successful focused execution" },
+    { "id": "waiting", "result": "case-waiting.json", "evidence": "successful final focused execution with screenshots, occlusion probes and lower-half pixel differences" }
+  ],
+  "finalWaitingPixelLowerHalfChanges": { "393x740": 372, "360x740": 363, "390x700": 363 },
+  "historicalFailureFiles": ["failure.json", "failure.png"],
+  "nextAcceptance": "Run all default cases once against the deployed final source with START_CASES unset.",
+  "boundary": "Simulated orientation events and virtual clock are browser evidence. Physical-device sensitivity, fatigue and human comprehension remain separate. Existing debug teleports accelerate lesson and record progression."
+}

@@ -73,7 +73,7 @@ function isRunBest(value) {
   return value
     && typeof value === 'object'
     && Number.isInteger(value.stages)
-    && value.stages >= 0
+    && value.stages > 0
     && Number.isFinite(value.totalTimeMs)
     && value.totalTimeMs >= 0
     && typeof value.at === 'string'
@@ -112,10 +112,12 @@ export function saveRunBest(result) {
 
   if (!validResult) return { updated: false, saved: false, best: null };
 
-  const bests = loadRunBests(result.level);
+  const key = runBestsKey(result.level);
+  const stored = read(key, {});
   const category = result.usedContinue ? 'withContinue' : 'noContinue';
-  const previous = bests[category];
-  if (!isBetterRun(result, previous)) {
+  const previous = isRunBest(stored[category]) ? stored[category] : null;
+  // 0面は保存不要の正常な終了。以前の0面本文もこの読み取りでは変えない。
+  if (result.stages === 0 || !isBetterRun(result, previous)) {
     return { updated: false, saved: true, best: previous };
   }
 
@@ -125,8 +127,13 @@ export function saveRunBest(result) {
     totalTimeMs: result.totalTimeMs,
     at: new Date().toISOString(),
   };
-  bests[category] = best;
-  const saved = write(runBestsKey(result.level), bests);
+  // 別枠に残る過去の0面も、対象枠の更新に巻き込んで削除しない。
+  const bests = {
+    noContinue: stored.noContinue ?? null,
+    withContinue: stored.withContinue ?? null,
+    [category]: best,
+  };
+  const saved = write(key, bests);
   return { updated: true, saved, best };
 }
 

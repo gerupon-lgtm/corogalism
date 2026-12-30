@@ -1,0 +1,24 @@
+/* T-314: 迷路を覆う背景と大きな円をやめ、開始待ちは小さな札にする。 */
+.countdown-layer,.countdown-layer.has-floor-intro{inset:8px 8px auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:5px;padding:0;background:none}
+.countdown-layer .countdown-medallion{display:grid;grid-template-columns:auto 1fr;gap:3px 8px;width:max-content;max-width:100%;min-height:32px;aspect-ratio:auto;padding:5px 10px;border:2px solid #e0b880;border-radius:12px;background:#fff3ddeb;box-shadow:0 2px 0 #92795580;color:#765235}
+.countdown-layer .countdown-label{display:none}
+.countdown-layer #countdown-number,.countdown-layer.is-preparing #countdown-number{font-size:20px;line-height:1.2;letter-spacing:.03em;animation:none;text-shadow:none;color:#a4642f}
+.countdown-layer .countdown-caption,.countdown-layer.has-floor-intro .countdown-caption{font-family:var(--sans);max-width:240px;margin:0;font-size:11px;line-height:1.5;white-space:normal;color:#765235;text-align:left}
+.countdown-layer.is-awaiting #countdown-number{display:none}
+.countdown-layer.is-awaiting .countdown-medallion{grid-template-columns:1fr}
+/* 意図した操作を待つ間は、既存の盤面下の案内位置を使う。迷路と高さを保つ。 */
+.countdown-layer.is-awaiting{inset:calc(100% + 5px) 0 auto;height:14px;gap:0}
+.countdown-layer.is-awaiting .countdown-medallion{min-height:0;padding:0;border:0;box-shadow:none;background:none}
+.countdown-layer.is-awaiting .countdown-caption{font-size:10.5px;line-height:14px;max-width:none;text-align:center;color:#d9cdb3}
+.countdown-layer.is-awaiting .floor-intro{display:none}
+body.awaiting-start #play-hint{visibility:hidden}
+/* 下辺の案内だけ枠の外へ出し、盤面の角はcanvas自身で丸く保つ。 */
+body.awaiting-start .board{overflow:visible;z-index:1}
+body.awaiting-start .board>#canvas{border-radius:9px}
+.countdown-layer button{grid-column:1/-1;pointer-events:auto;padding:6px 10px;min-height:34px;font-size:12px;line-height:1.35}
+.countdown-layer #btn-calibration-pointer{background:none;box-shadow:none;border:0;min-height:28px;font-size:10px;text-decoration:underline;color:#765235}
+.countdown-layer .floor-intro{display:grid;grid-template-columns:34px 1fr;gap:2px 7px;width:fit-content;max-width:270px;padding:6px 9px;border:1px solid #c4af82;border-radius:10px;background:#f7efdbe8;color:#5d593b;text-align:left}
+.countdown-layer .floor-intro canvas{grid-row:1/3;width:34px;height:30px;align-self:center;border-radius:5px}
+.countdown-layer .floor-intro strong{font-size:11px;line-height:1.4}
+.countdown-layer .floor-intro p{font-size:10px;line-height:1.4}
+#btn-pause-calibration-accept{font-size:12px}

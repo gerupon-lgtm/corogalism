@@ -188,7 +188,12 @@ export const CALIBRATION = {
   toleranceDeg: 2,
   minSamples: 5,
   maxSampleGapMs: 250,
+  helpAfterMs: 3000,
+  manualToleranceDeg: 6,
 };
+
+/** 開始前だけの意図確認。プレイ中の入力や物理には適用しない。 */
+export const START_INTENT = { magnitude: .12, holdMs: 120, maxStepMs: 50 };
 
 /** 承認済み試聴版v2の音量と発音制御。 */
 export const AUDIO = {

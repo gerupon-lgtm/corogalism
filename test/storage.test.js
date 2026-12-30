@@ -14,8 +14,9 @@ import {
 function createStorage(initial = {}) {
   const values = new Map(Object.entries(initial));
   return {
+    writes: [],
     getItem(key) { return values.has(key) ? values.get(key) : null; },
-    setItem(key, value) { values.set(key, value); },
+    setItem(key, value) { this.writes.push(key); values.set(key, value); },
   };
 }
 
@@ -74,16 +75,113 @@ test('ノーコンティニューとコンティニュー込みの記録を別�
 });
 
 test('不正なラン記録は未保存として読み飛ばす', () => {
-  globalThis.localStorage = createStorage({ 'corogalism-run-bests': '{broken' });
+  globalThis.localStorage = createStorage({ 'corogalism-run-bests-puzzle-v1': '{broken' });
   assert.deepEqual(loadRunBests(), { noContinue: null, withContinue: null });
 
   globalThis.localStorage = createStorage({
-    'corogalism-run-bests': JSON.stringify({
+    'corogalism-run-bests-puzzle-v1': JSON.stringify({
       noContinue: { stages: '5', totalTimeMs: 100, at: 'today' },
       withContinue: { stages: 2, totalTimeMs: -1, at: 'today' },
     }),
   });
   assert.deepEqual(loadRunBests(), { noContinue: null, withContinue: null });
+});
+
+const runCategories = ['normal', 'easy'].flatMap((level) => [false, true].map((usedContinue) => ({
+  level,
+  usedContinue,
+  category: usedContinue ? 'withContinue' : 'noContinue',
+  key: `corogalism-run-bests-puzzle-v1${level === 'easy' ? '-easy' : ''}`,
+})));
+
+test('初回の0面終了は4区分とも記録を作らず、保存失敗にも新記録にもならない', () => {
+  for (const { level, usedContinue, key } of runCategories) {
+    assert.deepEqual(saveRunBest({ level, usedContinue, stages: 0, totalTimeMs: 0 }), {
+      updated: false, saved: true, best: null,
+    });
+    assert.equal(localStorage.getItem(key), null);
+  }
+  assert.equal(localStorage.writes.length, 0);
+});
+
+test('0面終了でも4区分の正の自己ベストと保存本文をそのまま保つ', () => {
+  const best = (stages) => ({ stages, totalTimeMs: stages * 1000, at: '2026-12-30T00:00:00Z' });
+  const initial = {
+    'corogalism-run-bests-puzzle-v1': JSON.stringify({ noContinue: best(2), withContinue: best(3) }),
+    'corogalism-run-bests-puzzle-v1-easy': JSON.stringify({ noContinue: best(4), withContinue: best(5) }),
+  };
+  globalThis.localStorage = createStorage(initial);
+  for (const { level, usedContinue, category, key } of runCategories) {
+    const previous = JSON.parse(initial[key])[category];
+    assert.deepEqual(saveRunBest({ level, usedContinue, stages: 0, totalTimeMs: 0 }), {
+      updated: false, saved: true, best: previous,
+    });
+    assert.equal(localStorage.getItem(key), initial[key]);
+  }
+  assert.equal(localStorage.writes.length, 0);
+});
+
+test('過去の0面記録は現行と旧全世代・4区分で記録なしと読み、本文は削除しない', () => {
+  const zero = { stages: 0, totalTimeMs: 0, at: '2026-12-30T00:00:00Z' };
+  const initial = {};
+  for (const base of ['corogalism-run-bests-puzzle-v1', 'corogalism-run-bests-maze-v1', 'corogalism-run-bests-floor-v1', 'corogalism-run-bests']) {
+    for (const suffix of ['', '-easy']) initial[base + suffix] = JSON.stringify({ noContinue: zero, withContinue: zero });
+  }
+  globalThis.localStorage = createStorage(initial);
+  for (const level of ['normal', 'easy']) {
+    assert.deepEqual(loadRunBests(level), { noContinue: null, withContinue: null });
+    assert.deepEqual(loadLegacyRunBests(level), { noContinue: null, withContinue: null });
+    for (const usedContinue of [false, true]) {
+      assert.deepEqual(saveRunBest({ level, usedContinue, stages: 0, totalTimeMs: 0 }), {
+        updated: false, saved: true, best: null,
+      });
+    }
+  }
+  for (const [key, body] of Object.entries(initial)) assert.equal(localStorage.getItem(key), body);
+  assert.equal(localStorage.writes.length, 0);
+});
+
+test('過去の0面に続く最初の1面は4区分へ保存し、別枠の0面本文は書き換えない', () => {
+  const zero = { stages: 0, totalTimeMs: 0, at: '2026-12-30T00:00:00Z' };
+  for (const { level, usedContinue, category, key } of runCategories) {
+    const initial = { noContinue: zero, withContinue: zero };
+    globalThis.localStorage = createStorage({ [key]: JSON.stringify(initial) });
+    const record = saveRunBest({ level, usedContinue, stages: 1, totalTimeMs: 1000 });
+    assert.equal(record.updated, true);
+    assert.equal(record.saved, true);
+    assert.equal(record.best.stages, 1);
+    assert.equal(record.best.rulesVersion, 'puzzle-v1');
+    assert.deepEqual(loadRunBests(level)[category], record.best);
+    const other = usedContinue ? 'noContinue' : 'withContinue';
+    assert.deepEqual(JSON.parse(localStorage.getItem(key))[other], zero);
+    assert.deepEqual(localStorage.writes, [key]);
+    assert.deepEqual(loadRunBests(level === 'easy' ? 'normal' : 'easy'), { noContinue: null, withContinue: null });
+  }
+});
+
+test('0面でも入力の破損は保存成功にせず、保存本文を変えない', () => {
+  for (const change of [
+    { stages: -1 }, { stages: '0' }, { stages: 0.5 },
+    { totalTimeMs: -1 }, { totalTimeMs: Infinity }, { totalTimeMs: NaN },
+    { usedContinue: undefined },
+  ]) {
+    assert.deepEqual(saveRunBest({ stages: 0, totalTimeMs: 0, usedContinue: false, ...change }), {
+      updated: false, saved: false, best: null,
+    });
+  }
+  assert.equal(localStorage.writes.length, 0);
+});
+
+test('保存領域が使えなくても、有効な0面結果には保存エラーを返さず書き込まない', () => {
+  let writes = 0;
+  globalThis.localStorage = {
+    getItem() { throw new Error('blocked'); },
+    setItem() { writes++; throw new Error('blocked'); },
+  };
+  assert.deepEqual(saveRunBest({ stages: 0, totalTimeMs: 0, usedContinue: true }), {
+    updated: false, saved: true, best: null,
+  });
+  assert.equal(writes, 0);
 });
 
 test('ラン記録は既存の設定とプラクティス記録から独立している', () => {

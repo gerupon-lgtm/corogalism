@@ -81,6 +81,11 @@ function gateGeometry(stage,step){
   normalAxis:gate.axis==='x'?'y':'x',span:gate.axis==='x'?gate.w:gate.h};
 }
 
+/** 戸が移動した側の反対が開く。回転・反転後の移動軸から表示名だけを作る。 */
+function openingNames({axis,openSign}){
+ return {move:directionName({x:0,y:0,[axis]:openSign}),gap:directionName({x:0,y:0,[axis]:-openSign})};
+}
+
 function routeInstruction(stage,actor,target,index,tilt,navigate){
  const destination=target;target=navigate(actor,target);
  const desired={x:clamp((clamp((target.x-actor.x)*H.routeGain,H.routeSpeed)-(actor.vx??0))*H.routeDamping,H.routeMaxTilt),
@@ -92,16 +97,17 @@ function routeInstruction(stage,actor,target,index,tilt,navigate){
   rectangleDistance({x:actor.x+velocity.x*H.paddlePredictionSec,y:actor.y+velocity.y*H.paddlePredictionSec},w)<rectangleDistance(actor,w));
  const name=directionName(desired);
  if(!name&&speed(actor)>H.momentumMinSpeed&&alignment>H.coastAlignment){
-  return {id:`coast-${index}`,phase:'coast',text:'水平に戻して、球の勢いで進もう。',target,direction:{x:0,y:0}};
+  return {id:`coast-${index}`,phase:'coast',text:'球はまだ進む。水平に戻して、勢いを使おう。',target,direction:{x:0,y:0}};
  }
- if(paddle&&name)return {id:`paddle-${paddle.id}-${name}`,phase:'racket',text:`少し${name}に傾けて、ラケットのそばで調整しよう。`,target,direction:desired};
+ if(paddle&&name)return {id:`paddle-${paddle.id}-${name}`,phase:'racket',text:`当たる位置で向きが変わる。少し${name}へ傾けて調整。`,target,direction:desired};
  if(!goal&&length>H.coastDistance&&speed(actor)>H.coastSpeed&&alignment>H.coastAlignment&&dot(tilt,velocity)>0){
-  return {id:`coast-${index}`,phase:'coast',text:'水平に戻して、球の勢いで進もう。',target,direction:{x:0,y:0}};
+  return {id:`coast-${index}`,phase:'coast',text:'球はまだ進む。水平に戻して、勢いを使おう。',target,direction:{x:0,y:0}};
  }
  const braking=dot(desired,to)<0;
  const phase=goal?'goal':braking?'brake':'route';
- const text=!name?'水平に戻して、球を落ち着かせよう。':braking?`弱く${name}に傾けて、勢いを落とそう。`:
-  goal?`少し${name}に傾けて、カップへ入ろう。`:`少し${name}に傾けて、${index===0?'入口':'次の通路'}へ進もう。`;
+ const text=!name?'水平に戻して、球を落ち着かせよう。':braking?`勢いで通り過ぎそう。弱く${name}に傾けて減速。`:
+  goal?`カップが近い。少し${name}に傾けて入ろう。`:distance(target,destination)>1e-8?
+   `壁が間にある。少し${name}へ、壁の端を回ろう。`:`カップへ続く${index===0?'入口':'通路'}へ。少し${name}に傾けよう。`;
  return {id:`${phase}-${index}-${name}`,phase,text,target,direction:desired};
 }
 
@@ -138,6 +144,7 @@ export function createPuzzleHints(stage){
    const geometry=gateGeometry(stage,step);
    if(!geometry){index++;continue;}
    const {gate,portal,normal,middle,open,closed,openSign,axis,normalAxis,span}=geometry;
+   const opening=openingNames(geometry);
    if(gateSide(actor,geometry)>radius+H.crossingMargin){index++;timingCut=false;continue;}
    const openEnough=Math.abs(gate[axis]-open)<H.gateOpenTolerance;
    const cross={x:middle.x,y:middle.y,[axis]:actor[axis]};
@@ -145,12 +152,12 @@ export function createPuzzleHints(stage){
    if(step.kind==='gate'){
     if(!openEnough&&!pathClear){
      const direction={x:0,y:0,[axis]:openSign*H.crossingTilt};
-     return {id:`open-${gate.id}`,phase:'open',text:`少し${directionName(direction)}に傾けて、${gate.label}の戸を開こう。`,target:step.waiting??portal.from,direction};
+     return {id:`open-${gate.id}`,phase:'open',text:`${gate.label}の戸が${opening.move}へ動くと${opening.gap}が空く。少し${opening.move}に傾けよう。`,target:step.waiting??portal.from,direction};
     }
     const next=steps[index+1]?.kind==='route'?steps[index+1].target:portal.to;
     const instruction=routeInstruction(stage,actor,next,index,tilt,navigate);
     if(instruction.phase!=='route'||!directionName(instruction.direction))return instruction;
-    return {...instruction,id:`pass-${gate.id}-${directionName(instruction.direction)}`,phase:'pass',text:`少し${directionName(instruction.direction)}に傾けて、開いた通路へ。`};
+    return {...instruction,id:`pass-${gate.id}-${directionName(instruction.direction)}`,phase:'pass',text:`${gate.label}の戸の${opening.gap}が空いた。少し${directionName(instruction.direction)}に傾けて通ろう。`};
    }
    const cutCoordinate=closed+span/2+openSign*H.cutOffset;
    const alongSpeed=(actor[axis==='x'?'vx':'vy']??0)*-openSign;
@@ -164,17 +171,17 @@ export function createPuzzleHints(stage){
     const prepareInput=clamp((-openSign*H.preparationSpeed-(actor[axis==='x'?'vx':'vy']??0))*H.routeDamping,H.preparationTilt);
     const direction={x:normal.x*H.approachTilt,y:normal.y*H.approachTilt,[axis]:prepareInput};
     const name=directionName(direction),adjusting=prepareInput*openSign>0;
-    const text=adjusting?`弱く${name}に傾けて、勢いを調整しよう。`:`少し${name}に傾けて、入口へ進もう。`;
+    const text=adjusting?`勢いが強い。弱く${name}に傾けて、勢いを調整。`:`あとで逆へ傾けるため、少し${name}で勢いをつくろう。`;
     return {id:`prepare-${gate.id}-${adjusting?'adjust':'forward'}-${name}`,phase:'build-momentum',text,target:{...portal.from,[axis]:cutCoordinate},direction};
    }
    const direction={x:normal.x*H.crossingTilt,y:normal.y*H.crossingTilt,[axis]:openSign*H.reverseTilt};
    const predictedCross={x:actor.x+(actor.vx??0)*H.predictionSec,y:actor.y+(actor.vy??0)*H.predictionSec};
    if(openEnough&&pathClear&&rectangleDistance({...predictedCross,[normalAxis]:middle[normalAxis]},gate)>radius+H.crossingMargin&&
       gateSide(actor,geometry)>-radius*2&&dot({x:actor.vx??0,y:actor.vy??0},normal)>H.coastSpeed){
-    return {id:`slide-${gate.id}`,phase:'slide',text:'水平に戻して、勢いで通ろう。',target:portal.to,direction:{x:0,y:0}};
+    return {id:`slide-${gate.id}`,phase:'slide',text:`戸の${opening.gap}が空いた。水平に戻し、球の勢いで通ろう。`,target:portal.to,direction:{x:0,y:0}};
    }
    const crossName=directionName(normal),reverseName=directionName({x:0,y:0,[axis]:openSign});
-   return {id:`cut-${gate.id}`,phase:'cutback',urgent:true,text:`今、${crossName}へ寄せつつ弱く${reverseName}へ切り返そう。`,target:portal.to,direction};
+   return {id:`cut-${gate.id}`,phase:'cutback',urgent:true,text:`戸が${reverseName}へ動き${opening.gap}が空く。今、弱く${reverseName}へ切り返し、${crossName}へ。`,target:portal.to,direction};
   }
   return null;
  }

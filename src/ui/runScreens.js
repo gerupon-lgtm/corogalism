@@ -43,10 +43,12 @@ export function createRunScreens(root) {
       find('run-stages').textContent = `${result.stages} 面`;
       find('run-time').textContent = seconds(result.totalTimeMs);
       find('run-no-damage').textContent = `${result.noDamageStages} 面`;
-      find('run-badge').hidden = !(record.updated && record.saved);
+      find('run-badge').hidden = !(result.stages > 0 && record.updated && record.saved);
       find('run-best').textContent = `この枠の自己ベスト: ${bestLabel(record.best)}`;
       find('run-save-note').textContent = record.saved
-        ? 'タイムはクリアした面のみ。無傷はげんきが減らなかった面の合計。自己ベストは面数優先、同面数なら速い記録です。'
+        ? result.stages === 0
+          ? 'まずは1面クリアをめざそう！もう一度挑戦できます。'
+          : 'タイムはクリアした面のみ。無傷はげんきが減らなかった面の合計。自己ベストは面数優先、同面数なら速い記録です。'
         : 'このブラウザでは記録を保存できませんでした。プレイは続けられます。';
     },
   };

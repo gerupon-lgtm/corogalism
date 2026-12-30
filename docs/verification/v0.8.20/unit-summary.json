@@ -1,0 +1,9 @@
+{
+  "version": "0.8.20",
+  "command": "node --test --test-concurrency=1",
+  "tests": 368,
+  "pass": 368,
+  "fail": 0,
+  "durationMs": 38871.681,
+  "boundary": "Final gameplay JavaScript and unit tests. Subsequent change only fixes clipping of the waiting caption in CSS; checked separately in Chrome at three sizes."
+}

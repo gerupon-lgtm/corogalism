@@ -39,10 +39,12 @@ export function createGameScreen(root) {
       calBtn.disabled = v.mode !== 'tilt';
       root.querySelector('#btn-pause-calibrate').hidden = v.mode !== 'tilt';
       if (v.now >= recoveryUntil) root.querySelector('#recovery-feedback').textContent = '';
-      el.querySelector('#game-status').textContent = v.paused ? '一時停止中。再開ボタンで続けます。'
+      let statusText = v.paused ? '一時停止中。再開ボタンで続けます。'
         : v.preparing ? '準備ができたら、3・2・1でスタート！'
+        : v.awaitingStart ? (v.mode==='tilt'?'道を見てから、少し傾けるとスタート。':'道を見てから、盤面を押すとスタート。')
         : !v.started ? '動き出すとタイム計測が始まります。' : '';
-      if (v.tutorial && !v.paused && !v.preparing) el.querySelector('#game-status').textContent = '好きなペースで、ゴールまで。';
+      if (v.tutorial && !v.paused && !v.preparing && !v.awaitingStart) statusText = '好きなペースで、ゴールまで。';
+      if(el.querySelector('#game-status').textContent!==statusText)el.querySelector('#game-status').textContent=statusText;
       if (v.hp) {
         hpBar.value = v.hp.ratio;
         hpBar.setAttribute('aria-valuetext', hpLabel(v.hp));

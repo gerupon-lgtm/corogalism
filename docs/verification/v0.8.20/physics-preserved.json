@@ -1,0 +1,417 @@
+{
+  "version": "0.8.20",
+  "baseline": "75ae587cb98522f88a68277dd0d6b0dadf13becb",
+  "configs": [
+    "AUDIO",
+    "BALL_LAB_AUDIO",
+    "BALL_LAB_BOUNCE",
+    "BALL_LAB_COTTON",
+    "BASE",
+    "CHALLENGE_LEVELS",
+    "CLAMP",
+    "DIFFICULTY",
+    "EASY_TIME",
+    "FLOOR_CHALLENGE",
+    "FLOOR_LAB",
+    "HOURGLASS",
+    "HP",
+    "ICE_LAB",
+    "LAB_EXPLORATION",
+    "LEAF",
+    "MAZE_VARIETY",
+    "PROGRESSIVE_WALLS",
+    "PUZZLE_HINTS",
+    "PUZZLE_MAIN",
+    "RECOVERY",
+    "REST",
+    "RUN",
+    "STAGE_THEMES",
+    "STICKY",
+    "TUNING",
+    "TUTORIAL",
+    "UI"
+  ],
+  "sourceHashes": {
+    "src/physics/integrator.js": "97e34c121642fd6cd0e7d495ae114b37299a9bcdfa491d2f86c97105382ccb76",
+    "src/physics/collision.js": "ea7a2b69ecb1a0c720b0f9cf32b366f0dbd70a8995241eb00f3f4c0638500ea2",
+    "src/physics/resolveParams.js": "3199dc81907f70f77004319d0424c35a6368168b979355f131cc6b2ae06ca961",
+    "src/physics/movingWalls.js": "46eaa3b6204963ce594aa668dbbf561f4b01c95931ba42a664b16c8415d805ff",
+    "src/input/tiltVector.js": "b7f6932903e3bbc78144f7d07983f4bc23f53a1f79df887e335abc44d9b96946",
+    "src/game/stagePlay.js": "b50b57cc15519b5e7b8e84c25438a56867b5bcd0c79b1d23d77ebbd8eaae97f6",
+    "src/game/hp.js": "a362a42b28f7d0ca81905e3b7d56e14037577ffc0819cce2cbd92dccf15183ec",
+    "src/game/challenge.js": "9e50af26e683a2a9407b4006f4ea1bae130bef333736b02ef3ded25d828c6213",
+    "src/game/progression.js": "fa407a6a4435918321b9ee05fcb9ca4bdf0c32d9d33989b427c99389d4078fd1",
+    "src/world/stage.js": "8de1725dec410667a33520439627abe530770837a4f61037b2d0fbdf27702a90",
+    "src/world/characters.js": "8737213edb88d48b8eab29877fb30e04b041341ba0b2282d89749aa430f3d18e",
+    "src/world/materials.js": "ba10f240e6a0c75d53ba97996b4e74f1e322db08570894e4204fc4d3d3bfad1d",
+    "src/world/floorThemes.js": "dbd8064db5b8da48610f12461a75bfa4a7ba866912967aee416f2c9b5cae1744",
+    "src/world/puzzleStage.js": "1f18a6c65fcbe0a62084612d68f679ca2eddea34053d89df8c30d20840697a51",
+    "src/world/progressiveWalls.js": "2ccdbbca9c0c41fe82562725633b0faeb16ae677bf41289017c1669f278002ef",
+    "src/maze/generator.js": "e8b216def21fa20c444f51907ab0755d130cca31caeeed0e2fe69c51fe75ed6c",
+    "src/maze/variation.js": "d789b6b2abaa753f9c07bb64e61a6ec08519885f7f79672bc92e4c7d81f33e49"
+  },
+  "sensorAngleTransformUnchanged": true,
+  "trajectories": [
+    {
+      "size": 7,
+      "seed": 7919,
+      "stage": 1,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 2.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 25,
+      "impacts": 1420,
+      "exactMatch": true
+    },
+    {
+      "size": 7,
+      "seed": 7919,
+      "stage": 11,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610944,
+        "vy": 0.07121244268115831
+      },
+      "wallHits": 21,
+      "impacts": 1547,
+      "exactMatch": true
+    },
+    {
+      "size": 7,
+      "seed": 7919,
+      "stage": 24,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610944,
+        "vy": 0.07121244268115831
+      },
+      "wallHits": 21,
+      "impacts": 1582,
+      "exactMatch": true
+    },
+    {
+      "size": 7,
+      "seed": 7919,
+      "stage": 40,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610944,
+        "vy": 0.07121244268115831
+      },
+      "wallHits": 21,
+      "impacts": 1582,
+      "exactMatch": true
+    },
+    {
+      "size": 7,
+      "seed": 271828,
+      "stage": 1,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 0.395,
+        "vx": 0.0016747561287610944,
+        "vy": 0.07121244268115831
+      },
+      "wallHits": 17,
+      "impacts": 1770,
+      "exactMatch": true
+    },
+    {
+      "size": 7,
+      "seed": 271828,
+      "stage": 11,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 23,
+      "impacts": 1611,
+      "exactMatch": true
+    },
+    {
+      "size": 7,
+      "seed": 271828,
+      "stage": 24,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 23,
+      "impacts": 1669,
+      "exactMatch": true
+    },
+    {
+      "size": 7,
+      "seed": 271828,
+      "stage": 40,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 23,
+      "impacts": 1669,
+      "exactMatch": true
+    },
+    {
+      "size": 8,
+      "seed": 7919,
+      "stage": 1,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 2.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 25,
+      "impacts": 1420,
+      "exactMatch": true
+    },
+    {
+      "size": 8,
+      "seed": 7919,
+      "stage": 11,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610944,
+        "vy": 0.07121244268115831
+      },
+      "wallHits": 21,
+      "impacts": 1547,
+      "exactMatch": true
+    },
+    {
+      "size": 8,
+      "seed": 7919,
+      "stage": 24,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610944,
+        "vy": 0.07121244268115831
+      },
+      "wallHits": 21,
+      "impacts": 1582,
+      "exactMatch": true
+    },
+    {
+      "size": 8,
+      "seed": 7919,
+      "stage": 40,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610944,
+        "vy": 0.07121244268115831
+      },
+      "wallHits": 21,
+      "impacts": 1582,
+      "exactMatch": true
+    },
+    {
+      "size": 8,
+      "seed": 271828,
+      "stage": 1,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 0.395,
+        "vx": 0.0016747561287610944,
+        "vy": 0.07121244268115831
+      },
+      "wallHits": 17,
+      "impacts": 1770,
+      "exactMatch": true
+    },
+    {
+      "size": 8,
+      "seed": 271828,
+      "stage": 11,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 23,
+      "impacts": 1611,
+      "exactMatch": true
+    },
+    {
+      "size": 8,
+      "seed": 271828,
+      "stage": 24,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 23,
+      "impacts": 1669,
+      "exactMatch": true
+    },
+    {
+      "size": 8,
+      "seed": 271828,
+      "stage": 40,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 23,
+      "impacts": 1669,
+      "exactMatch": true
+    },
+    {
+      "size": 13,
+      "seed": 7919,
+      "stage": 1,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 2.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 25,
+      "impacts": 1420,
+      "exactMatch": true
+    },
+    {
+      "size": 13,
+      "seed": 7919,
+      "stage": 11,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610944,
+        "vy": 0.07121244268115831
+      },
+      "wallHits": 21,
+      "impacts": 1547,
+      "exactMatch": true
+    },
+    {
+      "size": 13,
+      "seed": 7919,
+      "stage": 24,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115831
+      },
+      "wallHits": 21,
+      "impacts": 1613,
+      "exactMatch": true
+    },
+    {
+      "size": 13,
+      "seed": 7919,
+      "stage": 40,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115831
+      },
+      "wallHits": 21,
+      "impacts": 1613,
+      "exactMatch": true
+    },
+    {
+      "size": 13,
+      "seed": 271828,
+      "stage": 1,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 23,
+      "impacts": 1611,
+      "exactMatch": true
+    },
+    {
+      "size": 13,
+      "seed": 271828,
+      "stage": 11,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 23,
+      "impacts": 1611,
+      "exactMatch": true
+    },
+    {
+      "size": 13,
+      "seed": 271828,
+      "stage": 24,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 23,
+      "impacts": 1669,
+      "exactMatch": true
+    },
+    {
+      "size": 13,
+      "seed": 271828,
+      "stage": 40,
+      "frames": 1800,
+      "finalActor": {
+        "x": 0.4222396179549289,
+        "y": 1.395,
+        "vx": 0.0016747561287610937,
+        "vy": 0.07121244268115834
+      },
+      "wallHits": 23,
+      "impacts": 1669,
+      "exactMatch": true
+    }
+  ],
+  "boundary": "Compares unchanged gameplay sources/configuration and 24 deterministic 1800-frame endpoints with saved v0.8.19 results. The deliberate startup wait changes when play begins; no claim of physical-device feel or human acceptance."
+}
